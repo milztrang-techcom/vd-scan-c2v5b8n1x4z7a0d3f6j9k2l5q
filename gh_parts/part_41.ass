@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.37,0:00:01.07,VietSub,,0,0,0,,CHỜ TÔI!
+Dialogue: 0,0:00:01.35,0:00:04.44,VietSub,,0,0,0,,TIỂU THƯ, NGƯỜI GỌI TÊN TÔI ÍT NHẤT HAI TIẾNG CŨNG ĐƯỢC MÀ, ĐÂU KHÓ GÌ!
+Dialogue: 0,0:00:04.91,0:00:05.93,VietSub,,0,0,0,,LẠI HÒA BÌNH NHỈ.
+Dialogue: 0,0:00:07.31,0:00:08.06,VietSub,,0,0,0,,CHẮC THẾ.
+Dialogue: 0,0:00:08.89,0:00:11.11,VietSub,,0,0,0,,ĐÂY LÀ MỘT THIẾU NỮ HUYẾT TỘC ĐANG TRỪ TÀ ĐẤY.
+Dialogue: 0,0:00:11.30,0:00:13.43,VietSub,,0,0,0,,YÊU MA QUỶ QUÁI CÚT ĐI, YÊU MA QUỶ QUÁI CÚT!
+Dialogue: 0,0:00:13.61,0:00:15.65,VietSub,,0,0,0,,CÒN ĐÂY LÀ THIẾU NIÊN NÓI CÂU KINH NGƯỜI.
+Dialogue: 0,0:00:15.83,0:00:17.13,VietSub,,0,0,0,,TRÁI ĐẤT LÀ LOLI MÀ.
+Dialogue: 0,0:00:17.22,0:00:18.98,VietSub,,0,0,0,,KHÔNG ĐỔI ĐƯỢC SUY NGHĨ CỦA TA ĐÂU.
+Dialogue: 0,0:00:20.19,0:00:22.04,VietSub,,0,0,0,,BÀI THUỐC CỔ NÀY XEM RA CHẲNG ĂN THUA.
+Dialogue: 0,0:00:22.78,0:00:24.07,VietSub,,0,0,0,,BỆNH CŨNG TIẾN HÓA NHỈ.
+Dialogue: 0,0:00:24.17,0:00:25.46,VietSub,,0,0,0,,VẬY THÌ LẤY ĐỘC TRỊ ĐỘC
+Dialogue: 0,0:00:25.88,0:00:28.11,VietSub,,0,0,0,,CẬU LÀ ĐỒ CHIM CÁNH CỤT HÔI
+Dialogue: 0,0:00:30.09,0:00:32.04,VietSub,,0,0,0,,CẬU LÀ AI THẾ? TÔI... TÔI LÀ TẦN PHONG.
+Dialogue: 0,0:00:32.78,0:00:33.89,VietSub,,0,0,0,,CẬU LÀ CÁNH CỤT HÔI
+Dialogue: 0,0:00:34.67,0:00:34.81,VietSub,,0,0,0,,CÔ
+Dialogue: 0,0:00:35.65,0:00:37.22,VietSub,,0,0,0,,CHÚNG TA LÀM VẬY CÓ ÍCH KHÔNG?
+Dialogue: 0,0:00:38.24,0:00:40.83,VietSub,,0,0,0,,TÔI CŨNG KHÔNG CHẮC LẮM, NHƯNG SÁCH ĐÚNG LÀ VIẾT NHƯ VẬY.
+Dialogue: 0,0:00:40.88,0:00:41.58,VietSub,,0,0,0,,THỬ XEM.
+Dialogue: 0,0:00:41.62,0:00:41.95,VietSub,,0,0,0,,ĐƯỢC RỒI, LÀM SAO ĐỂ TRỞ THÀNH NGƯỜI BÌNH THƯỜNG?
+Dialogue: 0,0:00:41.99,0:00:42.36,VietSub,,0,0,0,,ĐƯỢC RỒI.
+Dialogue: 0,0:00:43.38,0:00:44.49,VietSub,,0,0,0,,SAO CÔ LÀM VẬY
+Dialogue: 0,0:00:45.28,0:00:47.78,VietSub,,0,0,0,,CHẲNG PHẢI VÌ HAI NGƯỜI TỐI QUA QUÁ THẦN THÁNH ĐÓ SAO?
+Dialogue: 0,0:00:53.15,0:00:55.19,VietSub,,0,0,0,,CÔNG CHÚA NHỎ VẪN CÒN XEM ĐIỆN THOẠI ĐÓ À
+Dialogue: 0,0:00:55.93,0:00:58.43,VietSub,,0,0,0,,BÂY GIỜ ĐÃ LÀ GIỜ ĐI NGỦ RỒI, MÀ CÒN THỨC KHUYA THÌ...
+Dialogue: 0,0:00:58.80,0:01:00.00,VietSub,,0,0,0,,DA SẼ BỊ XẤU ĐI ĐẤY

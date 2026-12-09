@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.09,VietSub,,0,0,0,,TẦN PHONG RỐT CUỘC HẾT ĐAU BỤNG RỒI
+Dialogue: 0,0:00:01.11,0:00:03.33,VietSub,,0,0,0,,ĐIỀU CẦN CHÚ Ý ĐƯỢC DẶN CHÍNH LÀ CÁI NÀY.
+Dialogue: 0,0:00:03.70,0:00:05.37,VietSub,,0,0,0,,ĐÚNG LÚC ANH ĐANG PHÂN VÂN BỮA TỐI.
+Dialogue: 0,0:00:05.83,0:00:07.22,VietSub,,0,0,0,,NHẬN ĐƯỢC TIN NHẮN LÃO MÃ
+Dialogue: 0,0:00:07.78,0:00:08.52,VietSub,,0,0,0,,RỦ EM DÂU
+Dialogue: 0,0:00:08.89,0:00:10.56,VietSub,,0,0,0,,TỐI NAY CÙNG ĐI ĂN THỊT NƯỚNG NHÉ
+Dialogue: 0,0:00:11.67,0:00:12.69,VietSub,,0,0,0,,BUỔI TỐI HÔM ẤY
+Dialogue: 0,0:00:12.74,0:00:14.22,VietSub,,0,0,0,,NĂM NGƯỜI CÙNG NHAU ĂN CƠM.
+Dialogue: 0,0:00:14.35,0:00:15.74,VietSub,,0,0,0,,ĐỂ MỪNG HẠNH PHÚC HAI NGƯỜI
+Dialogue: 0,0:00:16.20,0:00:18.06,VietSub,,0,0,0,,TỐI NAY BUFFET TÔI TRẢ, ĂN THOẢI MÁI
+Dialogue: 0,0:00:18.48,0:00:19.22,VietSub,,0,0,0,,ĐÓI QUÁ.
+Dialogue: 0,0:00:20.56,0:00:21.48,VietSub,,0,0,0,,CHỊ EM GÌ ĐÂU
+Dialogue: 0,0:00:21.85,0:00:23.33,VietSub,,0,0,0,,THỊT NÀY ĐÃ CHÍN THẬT CHƯA
+Dialogue: 0,0:00:23.80,0:00:24.72,VietSub,,0,0,0,,CHÍN RỒI ĐẤY
+Dialogue: 0,0:00:25.19,0:00:27.41,VietSub,,0,0,0,,PHẢI ĂN NON ĐẤY, KHÔNG ĂN NHANH THÌ NÓ GIÀ MẤT
+Dialogue: 0,0:00:27.87,0:00:29.91,VietSub,,0,0,0,,ĐÂY TOÀN LÀ HUYẾT SẮC TỐ ĐẦY ẮP HẾT CẢ ĐẤY
+Dialogue: 0,0:00:30.13,0:00:30.72,VietSub,,0,0,0,,NHÌN
+Dialogue: 0,0:00:31.06,0:00:31.53,VietSub,,0,0,0,,TRO
+Dialogue: 0,0:00:32.41,0:00:35.56,VietSub,,0,0,0,,NÓI GÌ THẾ, MIẾNG NÀY DAI GIÒN LẮM, NGOÀI GIÒN TRONG MỀM ĐẤY, ĂN THỬ XEM
+Dialogue: 0,0:00:36.48,0:00:38.33,VietSub,,0,0,0,,KHÔNG ĐƯỢC, CHƯA CHÍN, NƯỚNG THÊM CHÚT.
+Dialogue: 0,0:00:38.70,0:00:40.19,VietSub,,0,0,0,,HAI ĐỨA VẪN CÒN NON LẮM ĐẤY
+Dialogue: 0,0:00:40.56,0:00:41.67,VietSub,,0,0,0,,NHƯ THẾ SAO NO ĐƯỢC
+Dialogue: 0,0:00:43.57,0:00:43.94,VietSub,,0,0,0,,TIỂU NHÃ NẾM THỬ ĐI
+Dialogue: 0,0:00:45.19,0:00:48.15,VietSub,,0,0,0,,MÓN CHÍN VỚI ĐỒ UỐNG CỦA HỌ Ở ĐÂY NGON THẬT QUÁ ĐẤY, PHẢI KHÔNG ANH
+Dialogue: 0,0:00:48.24,0:00:51.76,VietSub,,0,0,0,,ĂN NHƯ THẾ THÌ SAO GỠ VỐN ĐƯỢC, CÒN PHẢI ĐỂ TÔI ĂN NHIỀU MỚI GỠ LẠI VỐN CƠ ĐẤY NHÉ
+Dialogue: 0,0:00:53.29,0:00:54.03,VietSub,,0,0,0,,ĂN KHÔNG?
+Dialogue: 0,0:00:54.40,0:00:54.77,VietSub,,0,0,0,,XIN CẬU ĐỪNG CẮN CẢ BỌN TÔI
+Dialogue: 0,0:00:56.72,0:00:57.42,VietSub,,0,0,0,,THÔI KỆ.
+Dialogue: 0,0:00:57.46,0:00:57.83,VietSub,,0,0,0,,TÔI CỨ ĂN TRÁI CÂY CỦA MÌNH
+Dialogue: 0,0:00:59.63,0:01:01.11,VietSub,,0,0,0,,LÁT NỮA LẤY THÊM ÍT ĐỒ NGỌT

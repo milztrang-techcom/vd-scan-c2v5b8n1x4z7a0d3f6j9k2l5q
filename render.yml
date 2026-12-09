@@ -1,0 +1,51 @@
+name: vd-render-segment
+on:
+  workflow_dispatch:
+    inputs:
+      idx:
+        description: "part index (00..13)"
+        required: true
+      start:
+        description: "start seconds"
+        required: true
+      duration:
+        description: "duration seconds"
+        required: true
+      asset_url:
+        description: "browser_download_url of source video"
+        required: true
+      ass_path:
+        description: "repo path of per-segment ASS"
+        required: true
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Restore source video cache
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: video.mp4
+          key: video-slow-v2
+      - name: Download source video
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: curl -L --retry 3 --fail -o video.mp4 "${{ inputs.asset_url }}"
+      - name: Render segment
+        run: |
+          F="part_${{ inputs.idx }}.ass"
+          cp "${{ inputs.ass_path }}" "$F"
+          ffmpeg -y -hide_banner -loglevel error \
+            -ss ${{ inputs.start }} -i video.mp4 -t ${{ inputs.duration }} \
+            -filter_complex "[0:v]split=2[base][t];[t]crop=1280:108:0:576,boxblur=14:2[bl];[base][bl]overlay=0:576,ass='$F'[v]" \
+            -map "[v]" -an -c:v libx264 -preset veryfast -crf 26 \
+            -pix_fmt yuv420p -threads 0 "part_${{ inputs.idx }}.mp4"
+          ls -lh "part_${{ inputs.idx }}.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ inputs.idx }}
+          path: part_${{ inputs.idx }}.mp4
+          retention-days: 1

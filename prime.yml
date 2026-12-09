@@ -1,0 +1,21 @@
+name: prime-source-cache
+on:
+  workflow_dispatch:
+    inputs:
+      asset_url:
+        description: "browser_download_url of video_slow.mp4"
+        required: true
+jobs:
+  prime:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: video.mp4
+          key: video-slow-v2
+      - name: Download source video
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: curl -L --retry 3 --fail -o video.mp4 "${{ inputs.asset_url }}"
+      - name: Verify
+        run: ls -lh video.mp4

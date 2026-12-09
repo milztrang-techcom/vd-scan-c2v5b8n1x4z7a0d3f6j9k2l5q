@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.27,0:00:03.01,VietSub,,0,0,0,,THỢ TÂY.
+Dialogue: 0,0:00:06.48,0:00:07.41,VietSub,,0,0,0,,HỌ THẤY RỒI
+Dialogue: 0,0:00:12.41,0:00:13.15,VietSub,,0,0,0,,GỌI RỒI
+Dialogue: 0,0:00:26.53,0:00:26.90,VietSub,,0,0,0,,CHẲNG NHỮNG NGƯỜI CÒN ĂN ĐƯỢC MÀ MUA.
+Dialogue: 0,0:00:30.98,0:00:31.35,VietSub,,0,0,0,,CHẾT
+Dialogue: 0,0:00:33.58,0:00:35.23,VietSub,,0,0,0,,MỘT NGỤM MÁU TƯƠI LÀM TA TỈNH TÁO
+Dialogue: 0,0:00:50.00,0:00:50.46,VietSub,,0,0,0,,SÁU

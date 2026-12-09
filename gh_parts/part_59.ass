@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.02,VietSub,,0,0,0,,TÔI ĐÂU CÓ HÁO SẮC
+Dialogue: 0,0:00:01.11,0:00:03.06,VietSub,,0,0,0,,CHỈ LÀ TRÁI TIM TÔI VỠ THÀNH NHIỀU MẢNH
+Dialogue: 0,0:00:03.15,0:00:05.37,VietSub,,0,0,0,,MỖI MẢNH CHUNG THỦY VỚI MỘT NHÂN VẬT GIẤY RIÊNG
+Dialogue: 0,0:00:05.83,0:00:06.67,VietSub,,0,0,0,,TIM LỰU À?
+Dialogue: 0,0:00:06.85,0:00:08.70,VietSub,,0,0,0,,RÕ LÀ ĐẠI TRƯỢNG PHU BIẾT CO BIẾT DUỖI
+Dialogue: 0,0:00:08.98,0:00:10.56,VietSub,,0,0,0,,YÊU VỢ THÌ SAO GỌI LÀ SỢ ĐƯỢC?
+Dialogue: 0,0:00:12.22,0:00:16.48,VietSub,,0,0,0,,CẬU ĐÃ CHỈNH TẦN PHONG NHÀ TÔI THÀNH CÁI KIỂU GÌ RỒI, TÔI CẢM NHẬN ĐƯỢC RÕ RÀNG CÁI CẢM GIÁC ĐÓ RỒI ĐẤY
+Dialogue: 0,0:00:16.57,0:00:19.63,VietSub,,0,0,0,,TÔI THỈNH THẦN THÀNH CÔNG RỒI, MỘT LUỒNG THÔI THÚC NGUYÊN THỦY DÂNG LÊN
+Dialogue: 0,0:00:21.67,0:00:24.26,VietSub,,0,0,0,,CẬU CHẮC LÀ NÓ BẮT CHƯỚC MÈO CHỨ KHÔNG PHẢI KOALA THẬT À?
+Dialogue: 0,0:00:24.35,0:00:26.57,VietSub,,0,0,0,,TÔI NGHĨ CẢ HAI ĐỨA NÀY KHÔNG BIẾT VÙI CÁT ĐÂU
+Dialogue: 0,0:00:26.94,0:00:28.43,VietSub,,0,0,0,,CHỤP ẢNH CHO ĐỒNG NGHIỆP XEM
+Dialogue: 0,0:00:29.44,0:00:30.83,VietSub,,0,0,0,,HẮN NGỦ RỒI, MÌNH ĂN GÌ?
+Dialogue: 0,0:00:31.30,0:00:33.51,VietSub,,0,0,0,,Ừ, ĂN GÌ? HAY GỌI KHOAI TÂY CHIÊN ĐI, TÔI ĐỒNG Ý!
+Dialogue: 0,0:00:34.35,0:00:36.01,VietSub,,0,0,0,,NÊN THÊM TÍ TƯƠNG ỚT, KHÔNG KHÔNG
+Dialogue: 0,0:00:36.94,0:00:38.15,VietSub,,0,0,0,,MÙ TẠT MỚI ĐÚNG CHỨ?
+Dialogue: 0,0:00:38.93,0:00:39.07,VietSub,,0,0,0,,ỚT
+Dialogue: 0,0:00:39.91,0:00:41.48,VietSub,,0,0,0,,HAI NGƯỜI ĂN KIỂU ĐÓ ĐỀU SAI RỒI
+Dialogue: 0,0:00:41.67,0:00:43.52,VietSub,,0,0,0,,VÌ SỢ CAY NÊN KHÔNG DÁM ĂN CHÚT NÀO À?
+Dialogue: 0,0:00:43.89,0:00:45.00,VietSub,,0,0,0,,ĐÓ LÀ TƯ DUY KẺ YẾU
+Dialogue: 0,0:00:45.50,0:00:46.13,VietSub,,0,0,0,,LÃO MÃ
+Dialogue: 0,0:00:47.04,0:00:50.09,VietSub,,0,0,0,,Ý KIẾN CẬU PHIỀN THẬT ĐẤY TẦN PHONG À, HAI NGƯỜI HỌ RỐT CUỘC SAO THẾ?
+Dialogue: 0,0:00:50.19,0:00:52.96,VietSub,,0,0,0,,HAI NGƯỜI HỌ ẤY À, CHẲNG QUA LÀ LỖ TẤN ĐÁNH CHU THỤ NHÂN THÔI.
+Dialogue: 0,0:00:53.37,0:00:53.92,VietSub,,0,0,0,,GIẾT
+Dialogue: 0,0:00:54.72,0:00:56.30,VietSub,,0,0,0,,ĐÂU PHẢI CHÚ THUẬT HỒI CHIẾN.

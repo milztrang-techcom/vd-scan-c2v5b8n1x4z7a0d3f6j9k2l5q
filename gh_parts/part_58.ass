@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.04,VietSub,,0,0,0,,CHÚNG TA CỨ THẾ BỎ MẶC CHỊ THIẾN NHI Ở NHÀ MỘT MÌNH NHƯ VẬY SAO?
+Dialogue: 0,0:00:03.33,0:00:04.07,VietSub,,0,0,0,,BIẾT SAI?
+Dialogue: 0,0:00:04.35,0:00:04.86,VietSub,,0,0,0,,TẠI CẬU CỨ ĐÒI NẤU ĂN LÚC TÔI VẮNG NHÀ.
+Dialogue: 0,0:00:04.90,0:00:05.38,VietSub,,0,0,0,,TỆ
+Dialogue: 0,0:00:06.30,0:00:09.17,VietSub,,0,0,0,,CÔ ẤY CŨNG NHẤT QUYẾT ĂN HẾT BÁT CƠM TIỂU THƯ NẤU CHO BẰNG ĐƯỢC.
+Dialogue: 0,0:00:09.26,0:00:10.28,VietSub,,0,0,0,,KHÔNG ĐƯỢC PHÍ.
+Dialogue: 0,0:00:12.78,0:00:14.72,VietSub,,0,0,0,,KHÔNG THÌ CÔ ẤY ĐÂU NGẤT VÌ TINH BỘT GIỜ.
+Dialogue: 0,0:00:15.83,0:00:17.82,VietSub,,0,0,0,,TÔI THẤY CHỊ THIẾN NHI QUÉT DỌN VẤT VẢ NÊN
+Dialogue: 0,0:00:18.24,0:00:19.44,VietSub,,0,0,0,,ĐỊNH THƯỞNG CÔ ẤY CHÚT
+Dialogue: 0,0:00:19.63,0:00:21.44,VietSub,,0,0,0,,THÌ HIỆU QUẢ THƯỞNG NÀY TỐT QUÁ RỒI ĐẤY
+Dialogue: 0,0:00:21.48,0:00:24.26,VietSub,,0,0,0,,ĐỀU ĐÃ NGỦ AN YÊN KHÔNG CHÚT LO RỒI, ÔI THÔI TÔI SAI THẬT RỒI MÀ
+Dialogue: 0,0:00:25.00,0:00:27.04,VietSub,,0,0,0,,THÔI ĐƯỢC RỒI, VỀ NHÀ TÔI DẠY CÔ NẤU ĂN NHÉ
+Dialogue: 0,0:00:27.22,0:00:30.00,VietSub,,0,0,0,,CÒN HOẮC THIẾN NHI CHẮC CŨNG SẼ ĐƯỢC NGƯỜI THẦN ĐÓ ĐƯA VỀ THÔI
+Dialogue: 0,0:00:30.19,0:00:33.61,VietSub,,0,0,0,,LÃO PHU ĐÃ NÓI TỪ ĐẦU RỒI, BÁT MÌ NÀY PHẢI TRỘN VỚI BÊ TÔNG THÌ MỚI ĐÚNG CHỨ ĐẤY
+Dialogue: 0,0:00:33.89,0:00:35.93,VietSub,,0,0,0,,MÌ KHÔ NÓNG VỚI AXIT HIĐROXIT CŨNG ỔN ĐẤY
+Dialogue: 0,0:00:36.57,0:00:37.59,VietSub,,0,0,0,,TÔI SỐNG ĐỦ RỒI
+Dialogue: 0,0:00:38.15,0:00:39.72,VietSub,,0,0,0,,ANH BẰNG, THẾ NÀY ỔN THẬT KHÔNG
+Dialogue: 0,0:00:39.81,0:00:42.50,VietSub,,0,0,0,,ĐỪNG COI THƯỜNG BỌN TA, CÔ EM, PHÚ QUÝ KHÔNG THỂ CÁM DỖ ĐƯỢC.
+Dialogue: 0,0:00:42.63,0:00:43.61,VietSub,,0,0,0,,NGHÈO KHÔNG ĐỔI
+Dialogue: 0,0:00:43.98,0:00:44.91,VietSub,,0,0,0,,KHÔNG KHUẤT
+Dialogue: 0,0:00:45.28,0:00:48.70,VietSub,,0,0,0,,TIN ANH BẰNG ĐI, NHƯNG CÂU NÀY CÓ THẬT LIÊN QUAN GÌ ĐẾN BA NGƯỜI CÁC CẬU KHÔNG?
+Dialogue: 0,0:00:49.17,0:00:50.19,VietSub,,0,0,0,,MỘT KẺ CUỒNG NẠP
+Dialogue: 0,0:00:50.93,0:00:51.85,VietSub,,0,0,0,,OTAKU HÁO SẮC
+Dialogue: 0,0:00:52.64,0:00:53.48,VietSub,,0,0,0,,MỘT KẺ SỢ VỢ
+Dialogue: 0,0:00:54.44,0:00:56.48,VietSub,,0,0,0,,CÁI ĐÓ RÕ RÀNG LÀ ĐẦU TƯ CHO CÔNG TY GAME.
+Dialogue: 0,0:00:56.85,0:00:59.26,VietSub,,0,0,0,,GACHA LỆCH RỒI THÌ LÀ ĐẦU TƯ THẤT BẠI, ĐÚNG KHÔNG HẢ?
+Dialogue: 0,0:00:59.91,0:01:01.02,VietSub,,0,0,0,,TÔI ĐÂU CÓ HÁO SẮC

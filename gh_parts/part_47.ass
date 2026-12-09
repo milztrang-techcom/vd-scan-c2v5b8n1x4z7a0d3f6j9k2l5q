@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.74,VietSub,,0,0,0,,LÃO NGOAN NGÀN NĂM?
+Dialogue: 0,0:00:01.94,0:00:02.78,VietSub,,0,0,0,,HIỂU RỒI!
+Dialogue: 0,0:00:02.87,0:00:05.37,VietSub,,0,0,0,,TÓC BẠC NHƯNG MẶT NON THẬT RA LÀ LOLI TÓC TRẮNG ĐÓ RỒI.
+Dialogue: 0,0:00:06.02,0:00:07.31,VietSub,,0,0,0,,MỘT TIỂU MA HOÀN CỨT CHÓ
+Dialogue: 0,0:00:08.43,0:00:10.09,VietSub,,0,0,0,,TÔI CÒN NHIỀU PHÁT HIỆN TƯƠNG TỰ
+Dialogue: 0,0:00:10.28,0:00:11.39,VietSub,,0,0,0,,VÍ DỤ MẮT ƯNG SÓI
+Dialogue: 0,0:00:11.85,0:00:14.17,VietSub,,0,0,0,,CŨNG CÓ THỂ CHỈ MỘT ÁNH MẮT TRONG TRẺO NHƯ CHIM NON
+Dialogue: 0,0:00:14.26,0:00:17.69,VietSub,,0,0,0,,NHÌN BẠN BẰNG ÁNH MẮT NGÂY THƠ ĐÁNG YÊU HỆT NHƯ MỘT CHÚ CHÓ CON ĐANG LÀM NŨNG VẬY
+Dialogue: 0,0:00:18.70,0:00:22.04,VietSub,,0,0,0,,HƠN NGHÌN NĂM RỒI, CUỐI CÙNG ĐÃ CÓ NGƯỜI HIỂU ĐƯỢC NHỮNG SUY NGHĨ CỦA LÃO PHU
+Dialogue: 0,0:00:23.33,0:00:24.17,VietSub,,0,0,0,,ĐÂU CÓ ĐÂU
+Dialogue: 0,0:00:24.63,0:00:27.13,VietSub,,0,0,0,,RÕ RÀNG TRÍ TUỆ TIỀN BỐI QUÁ VƯỢT THỜI ĐẠI HỌ KHÔNG HIỂU
+Dialogue: 0,0:00:28.66,0:00:29.03,VietSub,,0,0,0,,KHÁ
+Dialogue: 0,0:00:29.63,0:00:30.65,VietSub,,0,0,0,,PHONG THÁI TA XƯA
+Dialogue: 0,0:00:30.74,0:00:33.52,VietSub,,0,0,0,,CÓ CƠ HỘI, TA THẬT MUỐN GIỚI THIỆU ĐỨA CON GÁI CỦA TA CHO NGƯƠI
+Dialogue: 0,0:00:34.54,0:00:35.32,VietSub,,0,0,0,,CÓ VỢ RỒI
+Dialogue: 0,0:00:36.11,0:00:37.51,VietSub,,0,0,0,,ĐÁNG TIẾC CHO NGU BÁ NHỈ
+Dialogue: 0,0:00:37.56,0:00:37.93,VietSub,,0,0,0,,NGU BÁ,
+Dialogue: 0,0:00:39.04,0:00:39.41,VietSub,,0,0,0,,BỐ GIÀ.
+Dialogue: 0,0:00:41.11,0:00:43.43,VietSub,,0,0,0,,ÔI CON GÁI, CON ĐÃ LỚN VÀ XINH ĐẸP THẾ NÀY RỒI ĐẤY
+Dialogue: 0,0:00:43.89,0:00:45.74,VietSub,,0,0,0,,LẦN TRƯỚC GẶP CON CÒN LÀ CỦ KHOAI NHỎ
+Dialogue: 0,0:00:46.20,0:00:48.43,VietSub,,0,0,0,,KHÔNG PHẢI ĐÂU BỐ, GIỜ LÀ LÚC NÓI CÂU NÀY À VẬY
+Dialogue: 0,0:00:48.80,0:00:50.56,VietSub,,0,0,0,,ÔI, BỐ MÀY ĐANG VUI QUÁ ĐI MẤT THÔI
+Dialogue: 0,0:00:50.74,0:00:53.43,VietSub,,0,0,0,,KHÔNG CHỈ BẤT NGỜ GẶP CON MÀ CÒN GẶP NGƯỜI CÓ CÙNG MÙI HƯƠNG
+Dialogue: 0,0:00:53.61,0:00:55.46,VietSub,,0,0,0,,À KHÔNG, LÀ NGƯỜI BẠN NHỎ CÙNG SỞ THÍCH
+Dialogue: 0,0:00:55.83,0:00:56.76,VietSub,,0,0,0,,HAI NIỀM VUI
+Dialogue: 0,0:00:57.50,0:00:59.26,VietSub,,0,0,0,,NGÀI ĐỊNH NÓI CÙNG MỘT GIUỘC ĐẤY À?
+Dialogue: 0,0:00:59.54,0:01:00.93,VietSub,,0,0,0,,ĐỪNG ĐỂ Ý MẤY CHI TIẾT ĐÓ

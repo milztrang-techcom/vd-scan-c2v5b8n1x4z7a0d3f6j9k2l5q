@@ -1,0 +1,43 @@
+name: vd-scan-30fps
+on:
+  workflow_dispatch:
+    inputs:
+      idx:
+        description: "part index"
+        required: true
+      start:
+        description: "start seconds"
+        required: true
+      duration:
+        description: "duration seconds"
+        required: true
+      asset_url:
+        description: "browser_download_url of video_slow.mp4"
+        required: true
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install OCR
+        run: pip install -q opencv-python numpy rapidocr-onnxruntime
+      - name: Restore source cache
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: video.mp4
+          key: video-slow-v2
+      - name: Download source video
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: curl -L --retry 3 --fail -o video.mp4 "${{ inputs.asset_url }}"
+      - name: Scan every frame
+        run: python scan_frames.py video.mp4 ${{ inputs.start }} ${{ inputs.duration }} scan_${{ inputs.idx }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scan-${{ inputs.idx }}
+          path: scan_${{ inputs.idx }}.json
+          retention-days: 1

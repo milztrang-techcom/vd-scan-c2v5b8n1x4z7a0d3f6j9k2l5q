@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.22,VietSub,,0,0,0,,SO VỚI CỠ CỦA MỘC TINH, THỔ TINH, CÁC HÀNH TINH KHỔNG LỒ
+Dialogue: 0,0:00:02.78,0:00:03.80,VietSub,,0,0,0,,TRÁI ĐẤT BÉ TÍ
+Dialogue: 0,0:00:04.26,0:00:05.19,VietSub,,0,0,0,,ĐÚNG LÀ LOLI!
+Dialogue: 0,0:00:05.74,0:00:08.24,VietSub,,0,0,0,,VÀ TRÁI ĐẤT LÀ HÀNH TINH DUY NHẤT HIỆN NAY CÓ SỰ SỐNG.
+Dialogue: 0,0:00:08.43,0:00:09.17,VietSub,,0,0,0,,CHẢ PHẢI
+Dialogue: 0,0:00:09.59,0:00:10.33,VietSub,,0,0,0,,TIỂU THƯ.
+Dialogue: 0,0:00:10.70,0:00:11.40,VietSub,,0,0,0,,NÓI SAO NHỈ?
+Dialogue: 0,0:00:11.44,0:00:12.18,VietSub,,0,0,0,,GỌI ĐI.
+Dialogue: 0,0:00:12.69,0:00:13.70,VietSub,,0,0,0,,ĐIỆN MẠNH CHO TA!
+Dialogue: 0,0:00:16.94,0:00:19.63,VietSub,,0,0,0,,ĐÔI VỢ CHỒNG TRẺ NHÀ NÀY ĐÚNG LÀ CHƠI ĐÙA THẬT BIẾT CÁCH QUÁ.
+Dialogue: 0,0:00:20.56,0:00:22.41,VietSub,,0,0,0,,ĐÂY LÀ MỘT THIẾU NỮ HUYẾT TỘC YẾU ỚT.
+Dialogue: 0,0:00:23.39,0:00:23.98,VietSub,,0,0,0,,THẤY
+Dialogue: 0,0:00:24.07,0:00:26.67,VietSub,,0,0,0,,YẾU ỚT Ở CHỖ NÀO? TÔI THẤY TIỂU THƯ NHÀ TA RẤT YẾU ỚT MÀ.
+Dialogue: 0,0:00:27.22,0:00:29.35,VietSub,,0,0,0,,QUÁI VẬT CHỈ SỐ NGỒI XE LĂN, IM TINH TIỂU ĐIỀN
+Dialogue: 0,0:00:31.11,0:00:33.33,VietSub,,0,0,0,,NÓI XEM, SAO CẬU LẠI MANG CUỘN THÉP TỚI ĐÂY VẬY?
+Dialogue: 0,0:00:33.52,0:00:34.44,VietSub,,0,0,0,,KHÔNG AI CẢN À
+Dialogue: 0,0:00:35.37,0:00:36.57,VietSub,,0,0,0,,TÔI CHỈ ĐI DẠO THÔI
+Dialogue: 0,0:00:36.76,0:00:38.05,VietSub,,0,0,0,,THẤY CUỘN THÉP BỎ KHÔNG?
+Dialogue: 0,0:00:38.70,0:00:39.63,VietSub,,0,0,0,,NHẶT VỀ THÔI
+Dialogue: 0,0:00:39.91,0:00:42.41,VietSub,,0,0,0,,TRƯỚC KHI LẤY, TÔI CÒN CỐ TÌNH LÊN MẠNG TRA THỬ MỘT CHÚT
+Dialogue: 0,0:00:42.59,0:00:45.37,VietSub,,0,0,0,,TIỂU TINH ƠI TIỂU TINH, BÊN ĐƯỜNG CÓ MỘT CUỘN THÉP KHÔNG AI NHẬN
+Dialogue: 0,0:00:45.56,0:00:46.48,VietSub,,0,0,0,,LẤY ĐƯỢC KHÔNG
+Dialogue: 0,0:00:47.41,0:00:48.89,VietSub,,0,0,0,,TÔI SẼ RÚT KHỎI THI TRÍ TUỆ
+Dialogue: 0,0:00:49.17,0:00:50.65,VietSub,,0,0,0,,THỨC ĐÊM NGHIÊN CỨU CUỘN THÉP
+Dialogue: 0,0:00:51.71,0:00:52.45,VietSub,,0,0,0,,NÓI
+Dialogue: 0,0:00:53.89,0:00:54.81,VietSub,,0,0,0,,LẤY THOẢI MÁI
+Dialogue: 0,0:00:55.19,0:00:56.94,VietSub,,0,0,0,,GIỚI CUỘN THÉP CÓ LUẬT BẤT THÀNH VĂN
+Dialogue: 0,0:00:57.68,0:01:00.65,VietSub,,0,0,0,,AI VÁC ĐƯỢC CUỘN THÉP ĐI THÌ CUỘN THÉP ĐÓ SẼ THUỘC VỀ NGƯỜI ĐÓ NGAY

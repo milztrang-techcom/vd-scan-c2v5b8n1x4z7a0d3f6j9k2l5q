@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.89,0:00:02.03,VietSub,,0,0,0,,ALÔ
+Dialogue: 0,0:00:03.06,0:00:05.74,VietSub,,0,0,0,,ANH YÊU, BÁNH MÌ EM ĐÃ LẤY RA NGOÀI RÃ ĐÔNG TỪ TRƯỚC RỒI ĐẤY.
+Dialogue: 0,0:00:06.30,0:00:08.33,VietSub,,0,0,0,,SỮA VỪA ĐẶT NGOÀI BAN CÔNG HÂM NÓNG XONG RỒI
+Dialogue: 0,0:00:08.70,0:00:10.83,VietSub,,0,0,0,,CHỊ THIẾN NHI ĐÃ ĐẾN TRƯỜNG MẪU GIÁO HỌC RỒI
+Dialogue: 0,0:00:11.30,0:00:12.22,VietSub,,0,0,0,,À KHÔNG, KHÔNG
+Dialogue: 0,0:00:12.87,0:00:14.07,VietSub,,0,0,0,,KHÔNG NGỦ NƯỚNG SOFA
+Dialogue: 0,0:00:14.72,0:00:16.67,VietSub,,0,0,0,,TÔI TÔI ĐANG QUÉT NHÀ VÀ TƯỚI HOA ĐÂY NÀY.
+Dialogue: 0,0:00:17.22,0:00:19.54,VietSub,,0,0,0,,LÁT NỮA TÔI SẼ VÀO TRONG MÁY GIẶT PHƠI QUẦN ÁO NHÉ.
+Dialogue: 0,0:00:19.72,0:00:22.87,VietSub,,0,0,0,,Ơ, SAO CÁI ĐIỀU KHIỂN MÁY LẠNH CỦA TÔI LẠI BẬT ĐƯỢC CẢ TIVI THẾ NÀY VẬY?
+Dialogue: 0,0:00:23.33,0:00:24.91,VietSub,,0,0,0,,ÔNG XÃ, LÁT NỮA VỀ SỬA ĐI NHÉ.
+Dialogue: 0,0:00:25.83,0:00:27.50,VietSub,,0,0,0,,CẬU CÓ HIỂU TIỂU THƯ NÓI GÌ KHÔNG?
+Dialogue: 0,0:00:27.69,0:00:29.44,VietSub,,0,0,0,,TÔI CÓ THỂ HIỂU TỪNG CHỮ CÔ ẤY NÓI.
+Dialogue: 0,0:00:29.72,0:00:31.48,VietSub,,0,0,0,,NHƯNG GHÉP LẠI THÌ TÔI KHÔNG HIỂU.
+Dialogue: 0,0:00:32.13,0:00:34.35,VietSub,,0,0,0,,ĐÓ ĐÓ RÕ RÀNG LÀ TÔI ĐANG CẢM NGỘ THIÊN ĐỊA CHỨ.
+Dialogue: 0,0:00:34.54,0:00:37.04,VietSub,,0,0,0,,THIÊN CƠ BẤT KHẢ LỘ, CÁC NGƯỜI KHÔNG HIỂU LÀ RẤT THƯỜNG.
+Dialogue: 0,0:00:37.41,0:00:40.28,VietSub,,0,0,0,,KHÔNG HỔ DANH LÀ TIỂU THƯ NHÀ TA, ĐÚNG LÀ MỘT CÔ HẦU GÁI YURI QUÁ.
+Dialogue: 0,0:00:40.83,0:00:44.63,VietSub,,0,0,0,,NÓI CHUYỆN KIỂU GÌ THẾ, TIỂU THƯ ĐÚNG LÀ TRÂU BÒ, TA CÒN TRÂU BÒ HƠN, TRÂU BÒ TRÂU BÒ QUÁ.
+Dialogue: 0,0:00:45.19,0:00:46.48,VietSub,,0,0,0,,THÔI THÔI, ĐỪNG ĐÙA NỮA.
+Dialogue: 0,0:00:46.67,0:00:49.44,VietSub,,0,0,0,,NÓI CHỨ, TẠI SAO CẬU LẠI CHO RẰNG TRÁI ĐẤT LÀ MỘT CÔ LOLI VẬY?
+Dialogue: 0,0:00:49.81,0:00:50.56,VietSub,,0,0,0,,ĐẾN NAY
+Dialogue: 0,0:00:51.11,0:00:54.81,VietSub,,0,0,0,,TRÁI ĐẤT KHOẢNG 4,6 TỶ NĂM TUỔI TRONG KHI VŨ TRỤ ĐÃ CÓ TỚI 13,8 TỶ NĂM LỊCH SỬ PHÁT TRIỂN
+Dialogue: 0,0:00:55.37,0:00:55.84,VietSub,,0,0,0,,SO
+Dialogue: 0,0:00:56.30,0:00:57.59,VietSub,,0,0,0,,TRÁI ĐẤT CHƯA LỚN MÀ?
+Dialogue: 0,0:00:57.87,0:00:59.63,VietSub,,0,0,0,,CẬU NHÌN VÀO HỆ MẶT TRỜI MỘT CHÚT ĐI.
+Dialogue: 0,0:00:59.72,0:01:02.22,VietSub,,0,0,0,,SO VỚI CỠ CỦA MỘC TINH, THỔ TINH, CÁC HÀNH TINH KHỔNG LỒ

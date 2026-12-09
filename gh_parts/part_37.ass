@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.02,VietSub,,0,0,0,,NHƯNG NHỜ ĐƯỢC HUYẾT TỘC CHE CHỞ
+Dialogue: 0,0:00:01.30,0:00:03.52,VietSub,,0,0,0,,THỂ CHẤT CỦA NÀNG KHỎE HƠN NGƯỜI THƯỜNG RẤT NHIỀU
+Dialogue: 0,0:00:03.70,0:00:06.67,VietSub,,0,0,0,,TUỔI THỌ TRUNG BÌNH CŨNG CAO HƠN, ĐẾN NĂM HOẮC THIẾN NHI LÊN SÁU TUỔI
+Dialogue: 0,0:00:07.04,0:00:09.35,VietSub,,0,0,0,,NÀNG NHẬN VIỆC LÀM NỮ HẦU THÂN CẬN NGU THANH HÀM
+Dialogue: 0,0:00:10.19,0:00:10.92,VietSub,,0,0,0,,CHĂM HƠN
+Dialogue: 0,0:00:12.31,0:00:13.52,VietSub,,0,0,0,,TA ĂN KHÔNG NỔI NỮA
+Dialogue: 0,0:00:14.54,0:00:15.56,VietSub,,0,0,0,,CÒN PHẢI LỚN NỮA
+Dialogue: 0,0:00:16.48,0:00:17.41,VietSub,,0,0,0,,CHO CÔ ĂN BÁNH
+Dialogue: 0,0:00:17.78,0:00:19.81,VietSub,,0,0,0,,SAU KHI NGU THANH HÀM SÁU TUỔI ĐÃ NGỦ SAY
+Dialogue: 0,0:00:20.00,0:00:22.22,VietSub,,0,0,0,,HOẮC THIẾN NHI MỚI MƯỜI HAI TUỔI SỢ NÀNG CÔ ĐƠN
+Dialogue: 0,0:00:22.41,0:00:23.52,VietSub,,0,0,0,,CŨNG NGUYỆN NGỦ SAY
+Dialogue: 0,0:00:24.07,0:00:24.91,VietSub,,0,0,0,,14 NĂM TRƯỚC
+Dialogue: 0,0:00:25.28,0:00:27.41,VietSub,,0,0,0,,PHONG ẤN CỦA NGU THANH HÀM BỊ VÔ TÌNH GIẢI TRỪ
+Dialogue: 0,0:00:27.59,0:00:29.17,VietSub,,0,0,0,,HOẮC THIẾN NHI CŨNG TỈNH DẬY
+Dialogue: 0,0:00:29.35,0:00:32.41,VietSub,,0,0,0,,NHƯNG VÌ TRẬN ĐỘNG ĐẤT NĂM ĐÓ NÊN ĐÃ KHÔNG THỂ TÌM THẤY NGU THANH HÀM
+Dialogue: 0,0:00:32.59,0:00:35.83,VietSub,,0,0,0,,BẤT ĐẮC DĨ, HOẮC THIẾN NHI ĐÀNH PHẢI HÒA NHẬP VỚI CUỘC SỐNG HIỆN ĐẠI TRƯỚC
+Dialogue: 0,0:00:36.02,0:00:38.52,VietSub,,0,0,0,,VỪA ĐI KHẮP NƠI LÀM THUÊ VỪA DÒ HỎI TIN TỨC CỦA TIỂU THƯ
+Dialogue: 0,0:00:38.89,0:00:41.85,VietSub,,0,0,0,,MỚI ĐÂY HOẮC THIẾN NHI ĐÃ BỎ NHIỀU TIỀN MUA HẲN MỘT CHIẾC ĐIỆN THOẠI
+Dialogue: 0,0:00:42.04,0:00:44.44,VietSub,,0,0,0,,TIỂU TINH, TIỂU TINH GIÚP TÔI TÌM TIỂU THƯ ĐƯỢC KHÔNG
+Dialogue: 0,0:00:45.56,0:00:50.00,VietSub,,0,0,0,,TÔI SẼ DÙNG CÁCH THẲNG THẮN NHẤT, ÍT VÒNG VO NHẤT VÀ ĐƠN GIẢN NHẤT ĐỂ NÓI THẬT RÕ CHO CÔ HIỂU NGAY LẬP TỨC
+Dialogue: 0,0:00:50.19,0:00:52.59,VietSub,,0,0,0,,HOẮC THIẾN NHI BỊ BUỘC PHẢI SỐNG CẢNH GIÀNH CÁ ĐỂ ĂN
+Dialogue: 0,0:00:52.78,0:00:55.74,VietSub,,0,0,0,,XIN LỖI, LẦN NÀY TÔI SẼ DÙNG CÁCH IM LẶNG NHẤT, ÍT NÓI NHẤT CÓ THỂ
+Dialogue: 0,0:00:56.67,0:00:57.96,VietSub,,0,0,0,,ĐÁNH HUYẾT TỘC, TÔI SỢ
+Dialogue: 0,0:00:58.33,0:00:59.72,VietSub,,0,0,0,,NHƯNG LOÀI NGƯỜI SẼ THẮNG

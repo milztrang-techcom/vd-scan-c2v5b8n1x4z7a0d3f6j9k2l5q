@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.20,VietSub,,0,0,0,,CÙNG ĐI CHUYẾN NÀY, TIỆN LÀM QUEN
+Dialogue: 0,0:00:02.41,0:00:03.80,VietSub,,0,0,0,,CÁI NÀY TÔI BIẾT RÕ RỒI ĐÓ
+Dialogue: 0,0:00:11.25,0:00:11.59,VietSub,,0,0,0,,MỘT CUỐN
+Dialogue: 0,0:00:11.62,0:00:11.99,VietSub,,0,0,0,,MỘT CHÚT
+Dialogue: 0,0:00:12.22,0:00:13.80,VietSub,,0,0,0,,CHUYỆN NÀY TÔI BIẾT RÕ TỪ LÂU
+Dialogue: 0,0:00:14.22,0:00:14.96,VietSub,,0,0,0,,THẦY GIÁO
+Dialogue: 0,0:00:21.67,0:00:22.41,VietSub,,0,0,0,,ĂN ĐI!
+Dialogue: 0,0:00:22.96,0:00:25.00,VietSub,,0,0,0,,VIỆC NÀY KHÔNG ĐƠN GIẢN NHƯ CÔ NGHĨ ĐÂU NHÉ
+Dialogue: 0,0:00:50.62,0:00:53.24,VietSub,,0,0,0,,TÔI NÓI VỚI CÔ BAO NHIÊU LẦN RỒI, ĐỪNG CÓ TÙY TIỆN NHƯ THẾ

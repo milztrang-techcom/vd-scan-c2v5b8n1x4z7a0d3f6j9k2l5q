@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.11,VietSub,,0,0,0,,LÁT NỮA LẤY THÊM ÍT ĐỒ NGỌT
+Dialogue: 0,0:00:01.48,0:00:02.31,VietSub,,0,0,0,,NÓI BỌN TÔI
+Dialogue: 0,0:00:02.41,0:00:04.26,VietSub,,0,0,0,,EM ÚT, CẬU CŨNG ĐÂU ĂN BÌNH THƯỜNG MÀ
+Dialogue: 0,0:00:04.95,0:00:05.64,VietSub,,0,0,0,,GÌ CƠ?
+Dialogue: 0,0:00:06.02,0:00:09.07,VietSub,,0,0,0,,CON GÁI ĂN ĐỒ NGỌT LÀ LẼ ĐƯƠNG NHIÊN, ĐÚNG LÀ ĐÚNG, CỨ PHẢI NÓI LÀ ĐÚNG
+Dialogue: 0,0:00:10.23,0:00:12.09,VietSub,,0,0,0,,HẢO TỶ MUỘI, CẬU HIỂU TỚ THẬT ĐẤY NHỈ.
+Dialogue: 0,0:00:12.96,0:00:17.13,VietSub,,0,0,0,,ĐÂU RA CẢ MỘT BÀN TOÀN NGƯỜI KỲ QUÁI NHƯ THẾ NÀY, CÁC NGƯỜI ĐÃ TỪNG ĐI ĂN BUFFET BAO GIỜ CHƯA VẬY HẢ?
+Dialogue: 0,0:00:17.22,0:00:19.26,VietSub,,0,0,0,,TẤT NHIÊN LÀ PHẢI ĂN MÓN ĐẮT RỒI, PHỤC VỤ.
+Dialogue: 0,0:00:19.63,0:00:21.30,VietSub,,0,0,0,,CHO TÔI VÀI BÍT TẾT VÀ THỊT CỪU.
+Dialogue: 0,0:00:21.39,0:00:23.24,VietSub,,0,0,0,,THÊM PHẦN LỚN CUA HOÀNG ĐẾ LOẠI NGON.
+Dialogue: 0,0:00:23.61,0:00:27.41,VietSub,,0,0,0,,KÈM TẤT CẢ CÁC LOẠI GIA VỊ, THƯA NGÀI, MÓN NÀY PHẢI MẤT MỘT LÚC LÂU MỚI TIÊU HÓA HẾT ĐƯỢC.
+Dialogue: 0,0:00:27.50,0:00:30.28,VietSub,,0,0,0,,TÔI BIẾT RỒI, LÀM THÊM MỘT CỐC LỚN TRÀ ĐEN ĐÁ LẠNH NỮA CHO TÔI.
+Dialogue: 0,0:00:30.65,0:00:32.78,VietSub,,0,0,0,,TRỜI ƠI ANH BẠN, GHÊ THẬT, VẪN LÀ ANH BIẾT ĂN.
+Dialogue: 0,0:00:36.87,0:00:37.57,VietSub,,0,0,0,,MẤY NGƯỜI ĐI TRÊN ĐƯỜNG PHỐ.
+Dialogue: 0,0:00:37.61,0:00:38.31,VietSub,,0,0,0,,HUYNH ĐỆ.
+Dialogue: 0,0:00:38.35,0:00:38.72,VietSub,,0,0,0,,QUAN HỆ?
+Dialogue: 0,0:00:40.19,0:00:41.39,VietSub,,0,0,0,,CÔNG KHAI HAY TỤI ĐỒN?
+Dialogue: 0,0:00:41.85,0:00:43.52,VietSub,,0,0,0,,CÓ CÁCH NÓI BÌNH THƯỜNG HƠN KHÔNG?
+Dialogue: 0,0:00:45.61,0:00:46.72,VietSub,,0,0,0,,CẢ PHÒNG TÒ MÒ.
+Dialogue: 0,0:00:48.57,0:00:48.94,VietSub,,0,0,0,,HAI NGƯỜI AI CƯA AI?
+Dialogue: 0,0:00:50.46,0:00:51.30,VietSub,,0,0,0,,NAM CƯA NỮ.
+Dialogue: 0,0:00:51.57,0:00:53.70,VietSub,,0,0,0,,CHẮC CHẮN LÀ CÔ TA ĐÁNH TẦN PHONG QUỲ XUỐNG.
+Dialogue: 0,0:00:53.89,0:00:55.83,VietSub,,0,0,0,,ĐỊNH BẮT VỀ LÀM ÁP TRẠI PHU QUÂN LUÔN À?
+Dialogue: 0,0:00:56.20,0:00:59.40,VietSub,,0,0,0,,CẢ BỌN NÀY TƯỞNG TƯỢNG GIỎI THẾ, SAO LẠI CHẲNG THẤY AI SỐT RUỘT GÌ VẬY NHỈ?
+Dialogue: 0,0:00:59.44,0:01:02.59,VietSub,,0,0,0,,CHUYỆN TIỆC RƯỢU NÀY DO DÌ ÚT TÔI PHỤ TRÁCH, CỨ CHỜ TIN TỨC CỦA DÌ ẤY ĐI.

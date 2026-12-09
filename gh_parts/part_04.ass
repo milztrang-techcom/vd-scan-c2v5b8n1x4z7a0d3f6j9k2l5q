@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.04,VietSub,,0,0,0,,BỊ ĐƯA VÀO TRẠI TRẺ MỒ CÔI.
+Dialogue: 0,0:00:00.09,0:00:00.93,VietSub,,0,0,0,,CHIẾC HỘP ĐÓ
+Dialogue: 0,0:00:01.57,0:00:03.43,VietSub,,0,0,0,,LÀ MÓN QUAN TRỌNG CHA MẸ ĐỂ LẠI CHO CÔ
+Dialogue: 0,0:00:04.07,0:00:04.81,VietSub,,0,0,0,,NGÀN NĂM
+Dialogue: 0,0:00:05.09,0:00:06.48,VietSub,,0,0,0,,E CÔ ẤY KHÔNG QUEN LÚC ĐẦU
+Dialogue: 0,0:00:06.82,0:00:07.36,VietSub,,0,0,0,,NGÀN
+Dialogue: 0,0:00:08.27,0:00:09.11,VietSub,,0,0,0,,CÔ CHƯA QUEN
+Dialogue: 0,0:00:10.79,0:00:11.12,VietSub,,0,0,0,,KHÔNG CÓ ĐỒNG LOẠI.
+Dialogue: 0,0:00:11.16,0:00:12.64,VietSub,,0,0,0,,SỐNG MỘT MÌNH
+Dialogue: 0,0:00:13.94,0:00:14.31,VietSub,,0,0,0,,RẤT GIỐNG NHỈ.
+Dialogue: 0,0:00:16.16,0:00:17.27,VietSub,,0,0,0,,TỪ TRƯỚC ĐẾN NAY VẤT VẢ LẮM NHỈ.
+Dialogue: 0,0:00:19.12,0:00:19.50,VietSub,,0,0,0,,TO GAN.
+Dialogue: 0,0:00:19.91,0:00:21.57,VietSub,,0,0,0,,GẦN QUÁ
+Dialogue: 0,0:00:21.76,0:00:22.78,VietSub,,0,0,0,,DÁM SỜ ĐẦU TA À
+Dialogue: 0,0:00:23.84,0:00:24.25,VietSub,,0,0,0,,GẦN
+Dialogue: 0,0:00:25.42,0:00:26.16,VietSub,,0,0,0,,XIN LỖI.
+Dialogue: 0,0:00:26.90,0:00:27.27,VietSub,,0,0,0,,ĐỪNG NHÚC NHÍCH.
+Dialogue: 0,0:00:27.64,0:00:28.75,VietSub,,0,0,0,,TA CŨNG ĐÂU BẢO NGƯƠI CẤT ĐI.
+Dialogue: 0,0:00:29.12,0:00:29.49,VietSub,,0,0,0,,Ý TA LÀ...
+Dialogue: 0,0:00:29.86,0:00:31.34,VietSub,,0,0,0,,BẢN CÔNG CHÚA THA THỨ CHO NGƯƠI.
+Dialogue: 0,0:00:39.26,0:00:40.00,VietSub,,0,0,0,,ĐỦ CHƯA?
+Dialogue: 0,0:00:42.19,0:00:43.03,VietSub,,0,0,0,,CHƠI ĐỦ CHƯA
+Dialogue: 0,0:00:43.98,0:00:44.53,VietSub,,0,0,0,,SAI.
+Dialogue: 0,0:00:46.43,0:00:47.18,VietSub,,0,0,0,,TẦN PHONG VỚI NHIỀU NĂM KINH NGHIỆM CHƠI GALGAME.
+Dialogue: 0,0:00:48.01,0:00:48.75,VietSub,,0,0,0,,TẦN PHONG VỚI NHIỀU NĂM KINH NGHIỆM CHƠI GALGAME.
+Dialogue: 0,0:00:49.12,0:00:49.87,VietSub,,0,0,0,,LẬP TỨC NHẬN RA.
+Dialogue: 0,0:00:50.24,0:00:50.98,VietSub,,0,0,0,,ĐÚNG LÀ KIÊU
+Dialogue: 0,0:00:52.09,0:00:53.20,VietSub,,0,0,0,,CÓ LẼ ĐÃ CÔ ĐƠN QUÁ LÂU RỒI.
+Dialogue: 0,0:00:53.94,0:00:54.68,VietSub,,0,0,0,,HIẾM KHI THƯ GIÃN
+Dialogue: 0,0:00:56.09,0:00:57.20,VietSub,,0,0,0,,KHÔNG NGỜ LẠI NGỦ THIẾP ĐI NHƯ VẬY.
+Dialogue: 0,0:00:57.58,0:00:58.32,VietSub,,0,0,0,,ĐẸP THẬT.
+Dialogue: 0,0:00:59.80,0:01:00.91,VietSub,,0,0,0,,THẤY TRỜI ĐÃ KHÔNG CÒN SỚM.

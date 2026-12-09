@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.59,VietSub,,0,0,0,,CHUYỆN TIỆC RƯỢU NÀY DO DÌ ÚT TÔI PHỤ TRÁCH, CỨ CHỜ TIN TỨC CỦA DÌ ẤY ĐI.
+Dialogue: 0,0:00:03.70,0:00:05.00,VietSub,,0,0,0,,CŨNG THẬT ĐÁNG CẢM THÁN
+Dialogue: 0,0:00:05.37,0:00:08.15,VietSub,,0,0,0,,NĂM ĐÓ XẢY RA CHUYỆN, Ở TRƯỜNG CẬU DỌA CHÚNG TÔI SỢ CHẾT KHIẾP.
+Dialogue: 0,0:00:08.33,0:00:09.81,VietSub,,0,0,0,,CẢ NGƯỜI CỨ MƠ MƠ MÀNG MÀNG
+Dialogue: 0,0:00:10.46,0:00:13.24,VietSub,,0,0,0,,HAI ANH EM TÔI ĐÃ TỐN KHÔNG ÍT CÔNG SỨC MỚI KÉO CẬU RA ĐƯỢC.
+Dialogue: 0,0:00:13.61,0:00:15.09,VietSub,,0,0,0,,DÙ HƠI QUÁ TAY MỘT CHÚT THÔI
+Dialogue: 0,0:00:17.69,0:00:19.44,VietSub,,0,0,0,,NẾU KHÔNG PHẢI ANH TA VỐN ĐÃ THẦN KỲ
+Dialogue: 0,0:00:19.63,0:00:21.07,VietSub,,0,0,0,,TÔI CÒN TƯỞNG HỌ TỤ LẠI THÌ
+Dialogue: 0,0:00:21.11,0:00:22.69,VietSub,,0,0,0,,IQ GIẢM XUỐNG CÒN BA TUỔI.
+Dialogue: 0,0:00:23.15,0:00:25.83,VietSub,,0,0,0,,ĐÚNG VẬY, QUAN HỆ CỦA HỌ THẬT SỰ TỐT, ĐÚNG LÀ THÂN THIẾT.
+Dialogue: 0,0:00:25.93,0:00:28.06,VietSub,,0,0,0,,NGHE NÓI SAU KHI NHÀ ANH PHONG GẶP CHUYỆN ĐÓ
+Dialogue: 0,0:00:28.15,0:00:29.72,VietSub,,0,0,0,,CŨNG NHỜ HAI NGƯỜI HỌ GIÚP ĐỠ
+Dialogue: 0,0:00:29.81,0:00:31.11,VietSub,,0,0,0,,MỚI THOÁT KHỎI BÓNG TỐI
+Dialogue: 0,0:00:31.85,0:00:33.06,VietSub,,0,0,0,,XẢY RA CHUYỆN RỒI.
+Dialogue: 0,0:00:33.52,0:00:34.26,VietSub,,0,0,0,,SAO VẬY?
+Dialogue: 0,0:00:34.31,0:00:35.42,VietSub,,0,0,0,,DUỆ ĐỆ, EM SAO VẬY?
+Dialogue: 0,0:00:36.11,0:00:37.78,VietSub,,0,0,0,,HÌNH NHƯ TÔI...
+Dialogue: 0,0:00:38.58,0:00:39.16,VietSub,,0,0,0,,ĐI XỬ
+Dialogue: 0,0:00:42.92,0:00:44.03,VietSub,,0,0,0,,NƠI ĐÓ.
+Dialogue: 0,0:00:51.48,0:00:53.06,VietSub,,0,0,0,,TIN TÌNH BÁO LÀ GIẢ MÀ.
+Dialogue: 0,0:00:55.70,0:00:56.07,VietSub,,0,0,0,,ĐÂY LÀ THIẾU NỮ HUYẾT TỘC MANG PHONG THÁI TIỂU THƯ, ĐANG NGẬM BÁNH MÌ.
+Dialogue: 0,0:00:59.17,0:01:01.20,VietSub,,0,0,0,,Ở GÓC PHỐ ĐỤNG TRÚNG NGƯỜI ĐỊNH MỆNH ĐẤY À

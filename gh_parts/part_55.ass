@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.39,VietSub,,0,0,0,,LÂU NAY ĐÃ ĐỂ CON CHỊU ẤM ỨC
+Dialogue: 0,0:00:02.22,0:00:04.21,VietSub,,0,0,0,,NHƯNG SINH MẠNG CHÚNG TA ĐÃ ĐẾN HỒI KẾT, CON
+Dialogue: 0,0:00:04.44,0:00:07.22,VietSub,,0,0,0,,NHỮNG GÌ CHA MẸ CÓ THỂ LÀM CHỈ LÀ ĐỂ CON ĐƯỢC SỐNG THẬT TỐT HƠN
+Dialogue: 0,0:00:07.96,0:00:09.26,VietSub,,0,0,0,,CON MUỐN SỐNG VỚI CHA MẸ
+Dialogue: 0,0:00:09.44,0:00:10.83,VietSub,,0,0,0,,NẾM THỬ MÓN TẦN PHONG NẤU
+Dialogue: 0,0:00:11.11,0:00:12.96,VietSub,,0,0,0,,XEM CÁCH SỐNG CỦA LOÀI NGƯỜI HIỆN ĐẠI
+Dialogue: 0,0:00:13.33,0:00:16.02,VietSub,,0,0,0,,TÔI CHƯA GIỚI THIỆU VỚI MỌI NGƯỜI CON NGƯỜI THÚ VỊ MỚI QUEN
+Dialogue: 0,0:00:19.72,0:00:21.85,VietSub,,0,0,0,,THANH HÀM LÚC NÀY
+Dialogue: 0,0:00:22.04,0:00:23.70,VietSub,,0,0,0,,ĐỂ HỌ CÓ THỂ YÊN TÂM RỜI KHỎI ĐÂY
+Dialogue: 0,0:00:24.35,0:00:26.94,VietSub,,0,0,0,,MẸ VỢ, CON XIN THỀ VỚI HAI NGƯỜI
+Dialogue: 0,0:00:27.31,0:00:29.54,VietSub,,0,0,0,,CON NHẤT ĐỊNH SẼ KHIẾN THANH HÀM VUI MỖI NGÀY
+Dialogue: 0,0:00:29.63,0:00:31.02,VietSub,,0,0,0,,KHÔNG ĐỂ CÔ ẤY BỊ THƯƠNG
+Dialogue: 0,0:00:32.04,0:00:32.78,VietSub,,0,0,0,,TẦN PHONG
+Dialogue: 0,0:00:38.70,0:00:40.56,VietSub,,0,0,0,,THƯA CHA MẸ
+Dialogue: 0,0:00:41.52,0:00:42.14,VietSub,,0,0,0,,SẼ ỔN
+Dialogue: 0,0:00:42.87,0:00:45.37,VietSub,,0,0,0,,NHƯNG KHÔNG CÒN CÔ ĐƠN NỮA, MÀ LÀ CÙNG NGƯỜI CON THÍCH
+Dialogue: 0,0:00:45.65,0:00:47.87,VietSub,,0,0,0,,CÙNG NHỮNG NGƯỜI THÍCH CON VÀ CẢ BẠN BÈ CỦA MÌNH
+Dialogue: 0,0:00:48.52,0:00:51.02,VietSub,,0,0,0,,CÔ CÔNG CHÚA NHỎ TỪNG CHỈ BIẾT NÚP SAU LƯNG CỦA CHA MẸ
+Dialogue: 0,0:00:51.67,0:00:52.50,VietSub,,0,0,0,,ĐÃ LỚN RỒI
+Dialogue: 0,0:00:56.16,0:00:56.90,VietSub,,0,0,0,,YÊN TÂM ĐI.
+Dialogue: 0,0:00:57.27,0:00:58.34,VietSub,,0,0,0,,NHƯ VẬY.
+Dialogue: 0,0:00:58.38,0:00:59.45,VietSub,,0,0,0,,TỐT NHẤT
+Dialogue: 0,0:00:59.49,0:01:00.60,VietSub,,0,0,0,,LỚN RỒI NHỈ

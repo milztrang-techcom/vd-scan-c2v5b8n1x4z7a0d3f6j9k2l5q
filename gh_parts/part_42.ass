@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.65,0:00:03.15,VietSub,,0,0,0,,ĐÂY LÀ LỜI CẢNH CÁO CUỐI, NẾU CÔ CÒN KHÔNG NGỦ THÌ...
+Dialogue: 0,0:00:03.52,0:00:04.44,VietSub,,0,0,0,,TỤI NÀY SẼ...
+Dialogue: 0,0:00:05.24,0:00:05.97,VietSub,,0,0,0,,NHẢY MÚA ĐI.
+Dialogue: 0,0:00:07.50,0:00:09.81,VietSub,,0,0,0,,ÔI ÔI, ĐẠI TIỂU THƯ ĐÚNG LÀ KHÔNG THỂ CẢN NỔI RỒI
+Dialogue: 0,0:00:13.43,0:00:14.63,VietSub,,0,0,0,,THẬT LÀ HẾT CÁCH RỒI
+Dialogue: 0,0:00:18.06,0:00:19.26,VietSub,,0,0,0,,TIỂU THƯ KHÔNG CẢN NỔI
+Dialogue: 0,0:00:22.59,0:00:23.61,VietSub,,0,0,0,,THẬT HẾT CÁCH RỒI
+Dialogue: 0,0:00:26.94,0:00:27.77,VietSub,,0,0,0,,KHÔNG CẢN NỔI
+Dialogue: 0,0:00:28.15,0:00:29.54,VietSub,,0,0,0,,LẠI NỮA.
+Dialogue: 0,0:00:43.70,0:00:44.25,VietSub,,0,0,0,,HẾT.
+Dialogue: 0,0:00:44.81,0:00:45.74,VietSub,,0,0,0,,KHÔNG CẢN NỔI
+Dialogue: 0,0:00:47.22,0:00:48.24,VietSub,,0,0,0,,TÔI HẾT KIẾP RỒI
+Dialogue: 0,0:00:48.80,0:00:51.02,VietSub,,0,0,0,,ANH TA THẦN THÁNH THÌ THÔI, SAO CẬU CŨNG BỊ LÂY?
+Dialogue: 0,0:00:52.31,0:00:55.46,VietSub,,0,0,0,,CÂU NÀY NGÀI CŨNG CÓ THỂ NÓI VỚI CHÍNH BẢN THÂN MÌNH À? VẬY Ý NGÀI LÀ GÌ?
+Dialogue: 0,0:00:55.65,0:00:58.52,VietSub,,0,0,0,,HAY CẬU NHỚ LẠI CUỘC ĐIỆN THOẠI TÔI GỌI CẬU DẬY SÁNG HÔM QUA ĐI?

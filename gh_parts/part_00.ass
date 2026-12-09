@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.46,0:00:01.39,VietSub,,0,0,0,,XE TẢI ĐÂM TỚI
+Dialogue: 0,0:00:02.82,0:00:05.18,VietSub,,0,0,0,,NHƯNG THIẾU NỮ HUYẾT TỘC BÍ ẨN NẪNG MẤT PHẦN THẮNG
+Dialogue: 0,0:00:07.96,0:00:10.74,VietSub,,0,0,0,,CHÀNG CÓ NGUYỆN CÙNG TA KẾT THÀNH BẠN ĐỜI, ĐỂ TỪ NAY TA HƯỞNG DỤNG
+Dialogue: 0,0:00:11.20,0:00:12.73,VietSub,,0,0,0,,VÀ SỐNG CHẾT CÓ NHAU CHĂNG?
+Dialogue: 0,0:00:13.70,0:00:16.30,VietSub,,0,0,0,,ĐÂY LÀ DẤU CHẤM HẾT CÔ ĐƠN, CŨNG LÀ KHỞI ĐẦU HẠNH PHÚC
+Dialogue: 0,0:00:16.67,0:00:17.31,VietSub,,0,0,0,,NGOAN
+Dialogue: 0,0:00:17.82,0:00:20.04,VietSub,,0,0,0,,ĐỂ TA XEM THÂN HÌNH CỦA ÔNG XÃ CÓ ĐƯỢC KHÔNG NÀO
+Dialogue: 0,0:00:24.35,0:00:26.02,VietSub,,0,0,0,,KHI TẦN PHONG TỈNH LẠI TRÊN GIƯỜNG BỆNH
+Dialogue: 0,0:00:26.20,0:00:28.43,VietSub,,0,0,0,,KÝ ỨC HỖN LOẠN KHIẾN ĐẠI NÃO HẮN TREO MÁY LUÔN
+Dialogue: 0,0:00:29.17,0:00:30.09,VietSub,,0,0,0,,KÝ ỨC RỐI BỜI
+Dialogue: 0,0:00:30.37,0:00:31.30,VietSub,,0,0,0,,ĐÂY LÀ ĐÂU THẾ
+Dialogue: 0,0:00:33.20,0:00:33.57,VietSub,,0,0,0,,XE TẢI ĐƯA TÔI SANG DỊ GIỚI
+Dialogue: 0,0:00:37.18,0:00:37.55,VietSub,,0,0,0,,ĐỨA BÉ NÀY CHẲNG LẼ BỊ TÔNG ĐẾN NGỐC RỒI
+Dialogue: 0,0:00:38.29,0:00:38.66,VietSub,,0,0,0,,MỘT HỒI LÂU.
+Dialogue: 0,0:00:38.80,0:00:40.66,VietSub,,0,0,0,,MÃI LÂU SAU TẦN PHONG MỚI NHẬN RÕ HIỆN TRẠNG
+Dialogue: 0,0:00:43.75,0:00:44.12,VietSub,,0,0,0,,HẮN VẪN CÒN CÓ THỂ VỀ NHÀ CHƠI GALGAME TIẾP
+Dialogue: 0,0:00:44.49,0:00:45.19,VietSub,,0,0,0,,TIN XẤU LÀ
+Dialogue: 0,0:00:45.23,0:00:47.83,VietSub,,0,0,0,,THIẾU NỮ XINH ĐẸP MÀ MÌNH GẶP E RẰNG CHỈ LÀ MỘT GIẤC MƠ.
+Dialogue: 0,0:00:48.20,0:00:50.01,VietSub,,0,0,0,,THẾ NHƯNG NGAY KHI XUẤT VIỆN VỀ NHÀ.
+Dialogue: 0,0:00:50.05,0:00:51.16,VietSub,,0,0,0,,DÁNG VẺ QUEN MÀ LẠ
+Dialogue: 0,0:00:52.33,0:00:53.07,VietSub,,0,0,0,,MỘT BÓNG HÌNH QUEN THUỘC MÀ XA LẠ ĐÃ THU HÚT SỰ CHÚ Ý CỦA CÔ.
+Dialogue: 0,0:00:57.14,0:00:58.25,VietSub,,0,0,0,,CUỐI CÙNG CÔ CŨNG XUẤT VIỆN RỒI NHỈ
+Dialogue: 0,0:00:59.12,0:00:59.86,VietSub,,0,0,0,,NÀY

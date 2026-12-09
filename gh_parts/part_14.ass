@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.19,0:00:01.76,VietSub,,0,0,0,,KHI HAI NGƯỜI TỚI ĐƯỢC ĐÍCH ĐẾN
+Dialogue: 0,0:00:02.59,0:00:04.17,VietSub,,0,0,0,,DIỆP TỬ THƯ NIỀM NỞ TIẾP ĐÃI HỌ
+Dialogue: 0,0:00:04.72,0:00:07.22,VietSub,,0,0,0,,MAY MÀ HUYẾT TỘC KHÔNG HỀ KIÊNG KỴ GÌ VỚI VIỆC ĂN UỐNG
+Dialogue: 0,0:00:07.59,0:00:08.89,VietSub,,0,0,0,,TỎI VẪN ĂN NHƯ THƯỜNG
+Dialogue: 0,0:00:09.07,0:00:11.30,VietSub,,0,0,0,,KHÔNG THÌ TẦN PHONG CHẮC PHẢI TOÁT CẢ MỒ HÔI HỘT
+Dialogue: 0,0:00:11.48,0:00:12.78,VietSub,,0,0,0,,TA TOÁT MỒ HÔI CẢ RỒI
+Dialogue: 0,0:00:13.52,0:00:14.44,VietSub,,0,0,0,,CÔ ẤY ĂN KINH
+Dialogue: 0,0:00:15.19,0:00:16.67,VietSub,,0,0,0,,CÔ BÉ THẾ MÀ ĂN ĐƯỢC VẬY SAO
+Dialogue: 0,0:00:17.13,0:00:18.70,VietSub,,0,0,0,,HAY LÀ TIỂU PHONG BẮT NẠT BÉ?
+Dialogue: 0,0:00:20.41,0:00:20.97,VietSub,,0,0,0,,SAO?
+Dialogue: 0,0:00:24.07,0:00:25.93,VietSub,,0,0,0,,CẬU VỚI TIỂU HÀM KHÔNG PHẢI CƯỚI GẤP À?
+Dialogue: 0,0:00:30.05,0:00:30.42,VietSub,,0,0,0,,CÁI GÌ?
+Dialogue: 0,0:00:30.78,0:00:32.78,VietSub,,0,0,0,,KHÔNG THỂ NÀO, DÌ ÚT SAO LẠI NHÌN RA ĐƯỢC?
+Dialogue: 0,0:00:32.96,0:00:35.09,VietSub,,0,0,0,,TÔI RÕ RÀNG ĐÃ KHỚP THÔNG TIN VỚI NGU THANH HÀM.
+Dialogue: 0,0:00:36.30,0:00:38.52,VietSub,,0,0,0,,SAO CÓ THỂ CHỨ DÌ ÚT, BỌN CON YÊU NHAU THẬT LÒNG ĐẤY MÀ.
+Dialogue: 0,0:00:38.56,0:00:38.70,VietSub,,0,0,0,,VẬY
+Dialogue: 0,0:00:39.81,0:00:40.83,VietSub,,0,0,0,,VẬY YÊN TÂM RỒI.
+Dialogue: 0,0:00:43.15,0:00:44.54,VietSub,,0,0,0,,ANH KHÔNG BẮT NẠT CÔ ẤY À?
+Dialogue: 0,0:00:49.40,0:00:49.77,VietSub,,0,0,0,,KHÔNG PHẢI.
+Dialogue: 0,0:00:50.19,0:00:52.41,VietSub,,0,0,0,,DÌ ÚT HIỂU LẦM GÌ THẾ, CÒN BẢO CON BẮT NẠT CÔ TA?
+Dialogue: 0,0:00:52.78,0:00:53.98,VietSub,,0,0,0,,NGƯỢC LẠI MỚI ĐÚNG.
+Dialogue: 0,0:00:54.77,0:00:55.51,VietSub,,0,0,0,,KHÔNG CÓ ĐÂU.
+Dialogue: 0,0:00:55.65,0:00:56.85,VietSub,,0,0,0,,SAO DÌ LẠI NGHĨ VẬY Ạ?
+Dialogue: 0,0:00:57.41,0:00:59.91,VietSub,,0,0,0,,THẾ SAO CÔ ẤY ĂN NHIỀU THẾ? KHÔNG CÓ, KHÔNG PHẢI ĐÂU.

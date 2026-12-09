@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.49,0:00:03.23,VietSub,,0,0,0,,BIẾN THÂN CỦA TÔI.
+Dialogue: 0,0:00:11.99,0:00:13.47,VietSub,,0,0,0,,VẬY TÔI ĐÚNG LÀ XUYÊN KHÔNG THẬT RỒI
+Dialogue: 0,0:00:14.63,0:00:15.46,VietSub,,0,0,0,,LỚN RỒI NHỈ
+Dialogue: 0,0:00:15.51,0:00:15.84,VietSub,,0,0,0,,ÔI TRỜI.
+Dialogue: 0,0:00:15.88,0:00:16.99,VietSub,,0,0,0,,CUỐI CÙNG CŨNG DỌN XONG.
+Dialogue: 0,0:00:17.37,0:00:18.48,VietSub,,0,0,0,,ĐỂ TÔI TỰ GIỚI THIỆU LẠI LẦN NỮA.
+Dialogue: 0,0:00:19.22,0:00:19.96,VietSub,,0,0,0,,BẢN CÔNG CHÚA TÊN LÀ NGU THANH HÀM.
+Dialogue: 0,0:00:20.09,0:00:22.59,VietSub,,0,0,0,,MỘT THIẾU NỮ TUỔI THANH XUÂN
+Dialogue: 0,0:00:23.00,0:00:24.49,VietSub,,0,0,0,,CÔNG CHÚA HUYẾT TỘC DANH GIÁ
+Dialogue: 0,0:00:24.91,0:00:27.50,VietSub,,0,0,0,,HÌNH THÁI VỪA RỒI LÀ LỚP NGỤY TRANG CỦA TA Ở NGOẠI GIỚI
+Dialogue: 0,0:00:28.24,0:00:29.72,VietSub,,0,0,0,,ĐỪNG ĐEM TA SO VỚI LŨ MA CÀ RỒNG CẤP THẤP ĐÓ
+Dialogue: 0,0:00:31.35,0:00:32.46,VietSub,,0,0,0,,THẤY BỘ ĐỒ TÔI MẶC CHƯA?
+Dialogue: 0,0:00:32.83,0:00:33.39,VietSub,,0,0,0,,BỌN TA LÀ ĐÔNG PHƯƠNG HUYẾT TỘC ĐÀNG HOÀNG.
+Dialogue: 0,0:00:33.43,0:00:35.79,VietSub,,0,0,0,,CHẲNG PHẢI LÀ VẪN PHẢI UỐNG NƯỚC ÉP LỰU NHƯ MỌI KHI ĐẤY THÔI SAO?
+Dialogue: 0,0:00:35.83,0:00:38.98,VietSub,,0,0,0,,ĐƯƠNG NHIÊN RỒI, HỒI ĐÓ CHÍNH LÀ CÔ ĐÃ CỨU MẠNG TÔI ĐÓ, KHÔNG AI KHÁC ĐÂU
+Dialogue: 0,0:00:39.40,0:00:40.14,VietSub,,0,0,0,,ĐƯƠNG NHIÊN RỒI
+Dialogue: 0,0:00:40.57,0:00:42.37,VietSub,,0,0,0,,HÔM ĐÓ XE CÔ GẶP NẠN, LAO XUỐNG VỰC
+Dialogue: 0,0:00:43.70,0:00:45.65,VietSub,,0,0,0,,NHƯNG LÚC ĐÓ CÔ ĐÃ BỊ THƯƠNG RẤT LÀ NẶNG
+Dialogue: 0,0:00:47.87,0:00:48.61,VietSub,,0,0,0,,TRONG TÌNH THẾ CẤP BÁCH
+Dialogue: 0,0:00:48.98,0:00:50.09,VietSub,,0,0,0,,DÙNG MÁU
+Dialogue: 0,0:00:50.98,0:00:51.72,VietSub,,0,0,0,,GIÚP NGƯƠI TU BỔ VÀ CƯỜNG HÓA THÂN THỂ
+Dialogue: 0,0:00:53.20,0:00:55.05,VietSub,,0,0,0,,TINH HUYẾT CỦA BỌN TA VÔ CÙNG QUÝ GIÁ
+Dialogue: 0,0:00:55.42,0:00:57.27,VietSub,,0,0,0,,TỐN TRĂM NĂM
+Dialogue: 0,0:00:58.01,0:00:58.38,VietSub,,0,0,0,,ĐỂ CỨU NGƯƠI MÀ TA TỐN MẤY TRĂM NĂM TU VI ĐẤY
+Dialogue: 0,0:00:59.12,0:00:59.87,VietSub,,0,0,0,,CÁI GÌ—

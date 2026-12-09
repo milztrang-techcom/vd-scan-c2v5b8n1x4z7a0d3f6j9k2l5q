@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.56,VietSub,,0,0,0,,NHƯNG KHÔNG NGỜ LÚC YÊU HOÀNG LÂM TỬ ẤY.
+Dialogue: 0,0:00:00.78,0:00:02.17,VietSub,,0,0,0,,ĐÃ GIÁNG LỜI NGUYỀN ĐỘC ÁC
+Dialogue: 0,0:00:02.59,0:00:04.81,VietSub,,0,0,0,,KHIẾN ĐẠI TỘC NÀY VĨNH VIỄN BỊ LỜI NGUYỀN HÀNH HẠ
+Dialogue: 0,0:00:05.00,0:00:06.30,VietSub,,0,0,0,,BỊ NGUYỀN, HỌ SỚM BIẾT
+Dialogue: 0,0:00:06.76,0:00:08.80,VietSub,,0,0,0,,KHÔNG CHỈ KHIẾN HẬU DUỆ CỦA HỌ KHÓ SINH NỞ
+Dialogue: 0,0:00:08.98,0:00:11.48,VietSub,,0,0,0,,CƠN HAM MUỐN UỐNG MÁU CŨNG KHIẾN HỌ CUỒNG BẠO VÔ CÙNG
+Dialogue: 0,0:00:11.85,0:00:13.28,VietSub,,0,0,0,,TRẢI QUA VÔ SỐ NĂM THÁNG.
+Dialogue: 0,0:00:13.43,0:00:16.39,VietSub,,0,0,0,,ĐẠI TỘC NÀY CUỐI CÙNG MỚI VƯỢT QUA ĐƯỢC PHẦN LỚN LỜI NGUYỀN ĐỘC ÁC
+Dialogue: 0,0:00:16.48,0:00:19.81,VietSub,,0,0,0,,ĐỂ HẬU DUỆ ĐƯỢC TIẾP NỐI, ĐỂ TINH THẦN CỦA HỌ MÃI MÃI KHÔNG CÒN BỊ HÀNH HẠ NỮA
+Dialogue: 0,0:00:20.00,0:00:22.13,VietSub,,0,0,0,,VÀ HỌ DÙNG THỨC ĂN KHÁC THAY CHO VIỆC UỐNG MÁU
+Dialogue: 0,0:00:23.43,0:00:26.48,VietSub,,0,0,0,,NHƯNG ĐÓ LÀ SỰ HY SINH LỚN CỦA VÔ SỐ TỘC NHÂN VÀ SỰ THẤT TRUYỀN TU VI
+Dialogue: 0,0:00:27.04,0:00:28.24,VietSub,,0,0,0,,PHỒN VINH XƯA KHÔNG CÒN
+Dialogue: 0,0:00:28.52,0:00:30.37,VietSub,,0,0,0,,TỘC NÀY BÈN ĐỔI TÊN, ẨN HỌ MÀ LÁNH XA.
+Dialogue: 0,0:00:30.56,0:00:33.89,VietSub,,0,0,0,,HÒA HỢP VỚI NHÂN TỘC NGÀY CÀNG CƯỜNG THỊNH, RỒI LƯU TRUYỀN ĐẾN TẬN NGÀY NAY.
+Dialogue: 0,0:00:33.98,0:00:36.39,VietSub,,0,0,0,,ĐÓ CHÍNH LÀ NHÀ HỌ HOẮC CHÚNG TA VÀO THỜI NHÀ ĐƯỜNG.
+Dialogue: 0,0:00:36.48,0:00:38.06,VietSub,,0,0,0,,TỘC TA RỐT CUỘC VẪN BỊ PHÁT HIỆN.
+Dialogue: 0,0:00:38.70,0:00:40.09,VietSub,,0,0,0,,VÕ HẬU VÌ TƯ DỤC CỦA MÌNH.
+Dialogue: 0,0:00:40.19,0:00:42.04,VietSub,,0,0,0,,MƯU TOAN ĐOẠT THUẬT TU LUYỆN.
+Dialogue: 0,0:00:42.22,0:00:44.91,VietSub,,0,0,0,,NHƯNG SỨC MẠNH NÀY TUYỆT ĐỐI KHÔNG THỂ TRAO CHO KẺ VÔ ĐỨC.
+Dialogue: 0,0:00:45.00,0:00:48.33,VietSub,,0,0,0,,SAU KHI TA TỪ CHỐI, Ả LIỀN ĐÁNH CẮP CẢ CƠ NGHIỆP THỊNH ĐƯỜNG CỦA VỊ THÁI TÔNG.
+Dialogue: 0,0:00:48.38,0:00:50.24,VietSub,,0,0,0,,ĐIỀU ĐỘNG BINH MÃ ĐẾN ĐỂ CƯỠNG ĐOẠT
+Dialogue: 0,0:00:50.56,0:00:53.33,VietSub,,0,0,0,,TỘC TA CHỈ CÒN HƠN TRĂM NGƯỜI, TỪ LÂU ĐÃ KHÔNG GIỎI CHIẾN ĐẤU.
+Dialogue: 0,0:00:53.43,0:00:56.85,VietSub,,0,0,0,,DÙ ĐÃ TU LUYỆN TRĂM NĂM, TU VI ẤY CŨNG KHÓ LÒNG CHỐNG NỔI ĐỘI THIẾT KỴ GIÁP ĐEN.
+Dialogue: 0,0:00:57.45,0:01:00.93,VietSub,,0,0,0,,TRONG CƠN NGUY NAN, TA ĐÀNH PHẢI PHONG ẤN THANH HÀM VÀ THIẾN NHI VÀO TẬN NÚI SÂU.

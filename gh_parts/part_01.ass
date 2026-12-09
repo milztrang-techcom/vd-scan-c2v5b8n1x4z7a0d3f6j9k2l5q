@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.23,0:00:01.71,VietSub,,0,0,0,,TA, NGU THANH HÀM
+Dialogue: 0,0:00:02.64,0:00:03.34,VietSub,,0,0,0,,TỪ HÔM NAY TRỞ ĐI
+Dialogue: 0,0:00:03.38,0:00:05.24,VietSub,,0,0,0,,CHÚNG TA SẼ SỐNG CHUNG NHƯ MỘT ĐÔI BẠN ĐỜI
+Dialogue: 0,0:00:07.46,0:00:07.74,VietSub,,0,0,0,,ĐỪNG LƠ ĐỄNH.
+Dialogue: 0,0:00:07.78,0:00:08.52,VietSub,,0,0,0,,ĐỪNG HÒNG
+Dialogue: 0,0:00:09.75,0:00:10.86,VietSub,,0,0,0,,ĐÃ KÝ
+Dialogue: 0,0:00:11.23,0:00:12.34,VietSub,,0,0,0,,MÀ HỐI HẬN THÌ TRỜI TRU ĐẤT DIỆT ĐẤY
+Dialogue: 0,0:00:13.57,0:00:14.27,VietSub,,0,0,0,,BÌNH CHỮA CHÁY ĐÓ
+Dialogue: 0,0:00:14.31,0:00:15.42,VietSub,,0,0,0,,ĐỎ?
+Dialogue: 0,0:00:16.43,0:00:16.80,VietSub,,0,0,0,,ĐÌNH ĐÌNH
+Dialogue: 0,0:00:17.17,0:00:17.91,VietSub,,0,0,0,,Ý LÀ?
+Dialogue: 0,0:00:21.62,0:00:23.47,VietSub,,0,0,0,,BÍ MẬT CỤ THỂ THÌ KHÔNG THỂ NÓI Ở ĐÂY
+Dialogue: 0,0:00:23.84,0:00:24.91,VietSub,,0,0,0,,MAU CHO TÔI VÀO NHÀ ĐI
+Dialogue: 0,0:00:24.95,0:00:26.06,VietSub,,0,0,0,,KHÔNG BỎ BẠN GÁI
+Dialogue: 0,0:00:29.49,0:00:31.35,VietSub,,0,0,0,,NHÌN THIẾU NỮ VÀO
+Dialogue: 0,0:00:31.39,0:00:32.41,VietSub,,0,0,0,,TẦN PHONG VẪN ĐƠ
+Dialogue: 0,0:00:32.78,0:00:33.70,VietSub,,0,0,0,,TÔI ĐÂU HỀ CÓ
+Dialogue: 0,0:00:35.24,0:00:36.35,VietSub,,0,0,0,,XUYÊN VÀO THẾ GIỚI GAME À
+Dialogue: 0,0:00:37.83,0:00:38.20,VietSub,,0,0,0,,ĐỂ TÔI GIÚP.
+Dialogue: 0,0:00:38.24,0:00:39.86,VietSub,,0,0,0,,THÔI, KHÔNG CẦN ĐÂU.
+Dialogue: 0,0:00:40.41,0:00:40.89,VietSub,,0,0,0,,NẶNG
+Dialogue: 0,0:00:40.94,0:00:41.68,VietSub,,0,0,0,,CÔ KHÔNG LÀM ĐƯỢC ĐÂU.
+Dialogue: 0,0:00:42.05,0:00:42.42,VietSub,,0,0,0,,ĐÙA THÔI.
+Dialogue: 0,0:00:42.79,0:00:43.48,VietSub,,0,0,0,,TÔI KHỎE LẮM ĐÓ.
+Dialogue: 0,0:00:43.52,0:00:44.54,VietSub,,0,0,0,,ANH NHÌN ĐI NÀY
+Dialogue: 0,0:00:46.23,0:00:46.97,VietSub,,0,0,0,,TÔI ĐÃ NÓI LÀ KHÔNG ĐƯỢC MÀ.
+Dialogue: 0,0:00:49.59,0:00:50.70,VietSub,,0,0,0,,RỐT CUỘC LÀ ĐỰNG CÁI GÌ
+Dialogue: 0,0:00:51.07,0:00:52.18,VietSub,,0,0,0,,TÔI ĐÃ BẢO LÀ NẶNG LẮM MÀ.
+Dialogue: 0,0:00:52.41,0:00:53.52,VietSub,,0,0,0,,ĐÂY LÀ CHÉN THÁNH
+Dialogue: 0,0:00:55.04,0:00:56.90,VietSub,,0,0,0,,RẤT QUAN TRỌNG
+Dialogue: 0,0:00:57.04,0:00:59.57,VietSub,,0,0,0,,VẬY RA ANH ĐÚNG LÀ HUYẾT TỘC THẬT.

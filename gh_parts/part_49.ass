@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.37,0:00:01.94,VietSub,,0,0,0,,NGƯỜI NÀY THEO LUẬT NHÂN TỘC...
+Dialogue: 0,0:00:02.04,0:00:03.52,VietSub,,0,0,0,,VỢ CHỒNG HỢP PHÁP VỚI CÔ ẤY.
+Dialogue: 0,0:00:04.81,0:00:07.50,VietSub,,0,0,0,,THẰNG NHÓC CƯỚI CON GÁI CHƯA THÀNH NIÊN CỦA TA, ĐÚNG KHÔNG?
+Dialogue: 0,0:00:08.15,0:00:09.35,VietSub,,0,0,0,,CÔ ẤY LÀ NGƯỜI LỚN RỒI
+Dialogue: 0,0:00:10.46,0:00:12.08,VietSub,,0,0,0,,VÀO THÁNH VẬT TỘC TA, BỚT LỜI ĐI.
+Dialogue: 0,0:00:18.89,0:00:19.72,VietSub,,0,0,0,,ĐÂY LÀ CHỖ
+Dialogue: 0,0:00:21.62,0:00:21.99,VietSub,,0,0,0,,HÊ HÊ HÊ, TRONG THÁNH VẬT TA.
+Dialogue: 0,0:00:23.61,0:00:26.67,VietSub,,0,0,0,,ĐẾN ĐÂY CHÀNG TRAI, TA THẤY CHÍN ĐỜI NHÀ NGƯƠI CÓ VẺ HƠI NHIỀU RỒI ĐẤY.
+Dialogue: 0,0:00:28.94,0:00:30.01,VietSub,,0,0,0,,NGẦN NÀY TUỔI RỒI
+Dialogue: 0,0:00:30.05,0:00:32.27,VietSub,,0,0,0,,MÀ TRƯỚC MẶT CON TRẺ CHẲNG RA DÁNG GÌ.
+Dialogue: 0,0:00:32.59,0:00:34.81,VietSub,,0,0,0,,PHU NHÂN ĐỪNG ĐÁNH NỮA, TA SAI RỒI.
+Dialogue: 0,0:00:35.23,0:00:36.72,VietSub,,0,0,0,,RÕ LÀ ĐỊA VỊ EM ÚT TRONG NHÀ.
+Dialogue: 0,0:00:37.09,0:00:37.42,VietSub,,0,0,0,,ĐỪNG CƯỜI MÀ.
+Dialogue: 0,0:00:37.46,0:00:38.90,VietSub,,0,0,0,,ANH VÀ TIỂU THƯ CŨNG VẬY À?
+Dialogue: 0,0:00:38.94,0:00:39.68,VietSub,,0,0,0,,ĐÚNG THẾ
+Dialogue: 0,0:00:41.20,0:00:43.61,VietSub,,0,0,0,,XIN LỖI NHÉ TIỂU HỮU, PHU QUÂN TA KHÔNG DỌA NGƯƠI CHỨ?
+Dialogue: 0,0:00:43.98,0:00:46.20,VietSub,,0,0,0,,MẸ ƠI.
+Dialogue: 0,0:00:46.62,0:00:47.36,VietSub,,0,0,0,,CHÀO THÍM SƯƠNG
+Dialogue: 0,0:00:48.11,0:00:48.47,VietSub,,0,0,0,,CON NHỚ MẸ
+Dialogue: 0,0:00:49.63,0:00:50.93,VietSub,,0,0,0,,TƯỞNG KHÔNG GẶP LẠI AI.
+Dialogue: 0,0:00:52.36,0:00:52.83,VietSub,,0,0,0,,LÂU
+Dialogue: 0,0:00:53.43,0:00:54.81,VietSub,,0,0,0,,ĐÃ XINH THẾ NÀY RỒI CƠ ĐẤY.
+Dialogue: 0,0:00:55.65,0:00:57.87,VietSub,,0,0,0,,TA CÒN THẤY NHIỀU THỨ MỚI LẠ CỦA LOÀI NGƯỜI, NHỈ
+Dialogue: 0,0:00:57.92,0:00:58.62,VietSub,,0,0,0,,VẬY À?
+Dialogue: 0,0:00:58.66,0:01:00.14,VietSub,,0,0,0,,THANH HÀM NHÀ TA GIỎI THẬT

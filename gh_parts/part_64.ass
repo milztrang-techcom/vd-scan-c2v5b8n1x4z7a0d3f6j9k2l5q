@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.31,VietSub,,0,0,0,,CÔ GÁI À, TA ĐÃ THẤY HÀNH ĐỘNG DŨNG CẢM CỦA CON, THẬT ĐÁNG KHEN!
+Dialogue: 0,0:00:02.73,0:00:04.59,VietSub,,0,0,0,,PHẨM CHẤT LƯƠNG THIỆN CỦA NGƯƠI ĐÃ KHIẾN TA CẢM ĐỘNG
+Dialogue: 0,0:00:04.81,0:00:06.67,VietSub,,0,0,0,,TA ĐEM SINH MỆNH CỦA MÌNH BAN CHO CON!
+Dialogue: 0,0:00:06.94,0:00:08.80,VietSub,,0,0,0,,XIN HÃY CHO TA MƯỢN THÂN THỂ CỦA CON!
+Dialogue: 0,0:00:08.98,0:00:10.93,VietSub,,0,0,0,,HÃY CÙNG SỬA CHỮA THẾ GIỚI BI THẢM NÀY!
+Dialogue: 0,0:00:14.44,0:00:17.59,VietSub,,0,0,0,,KHOAN ĐÃ, ĐÂY CHÍNH LÀ CÁI CỚ ĐỂ NGƯƠI CHIẾM LẤY THÂN THỂ CÔ BÉ ĐÓ SAO?
+Dialogue: 0,0:00:17.87,0:00:19.63,VietSub,,0,0,0,,LẤY VẬT CHẤT THẾ GIỚI LÀM MÔI GIỚI—
+Dialogue: 0,0:00:20.28,0:00:21.02,VietSub,,0,0,0,,TA MỚI VÁ
+Dialogue: 0,0:00:21.48,0:00:22.18,VietSub,,0,0,0,,CÙNG LỢI
+Dialogue: 0,0:00:22.23,0:00:22.97,VietSub,,0,0,0,,LÃO GIÀ
+Dialogue: 0,0:00:24.72,0:00:26.67,VietSub,,0,0,0,,TỰ NHIÊN CÓ THÂN XÁC THẬT, VẪN CHƯA QUEN
+Dialogue: 0,0:00:29.07,0:00:30.09,VietSub,,0,0,0,,ỪM, CÒN CỨU ĐƯỢC
+Dialogue: 0,0:00:31.39,0:00:32.04,VietSub,,0,0,0,,HOẮC
+Dialogue: 0,0:00:32.50,0:00:33.52,VietSub,,0,0,0,,NHỎ MÀ LẠ THẬT
+Dialogue: 0,0:00:34.63,0:00:37.04,VietSub,,0,0,0,,QUÊN MẤT TRÊN TAY CÒN MỘT NGƯỜI, SUÝT NỮA QUÊN LUÔN
+Dialogue: 0,0:00:37.41,0:00:38.52,VietSub,,0,0,0,,NGƯƠI Ở ĐÂY MỘT LÁT
+Dialogue: 0,0:00:40.05,0:00:40.42,VietSub,,0,0,0,,CHẢ TRÁCH NHÓC NÀY CHẠM ĐƯỢC THÁNH VẬT
+Dialogue: 0,0:00:42.78,0:00:43.61,VietSub,,0,0,0,,LÀ NGƯƠI LÀM
+Dialogue: 0,0:00:44.07,0:00:45.19,VietSub,,0,0,0,,NHƯNG Ở DÒNG GỐC
+Dialogue: 0,0:00:45.83,0:00:47.87,VietSub,,0,0,0,,HẮN VỚI CON GÁI NHÀ NGƯƠI VỐN NÊN KẾT DUYÊN
+Dialogue: 0,0:00:48.52,0:00:50.09,VietSub,,0,0,0,,TA CHỈ ĐẨY NÓ VỀ DÒNG GỐC THÔI
+Dialogue: 0,0:00:50.74,0:00:51.85,VietSub,,0,0,0,,SAU KHI XÁC NHẬN ỔN
+Dialogue: 0,0:00:51.90,0:00:53.38,VietSub,,0,0,0,,NÓ VÀO VIỆN
+Dialogue: 0,0:00:54.60,0:00:56.41,VietSub,,0,0,0,,RỒI LẤY THIẾU NỮ ĐÓ LÀM VẬT TRUNG GIAN ĐỂ NỐI LIỀN TRỜI ĐẤT
+Dialogue: 0,0:00:56.45,0:00:56.82,VietSub,,0,0,0,,CỨU NHỮNG SINH MẠNG KHÔNG ĐÁNG MẤT
+Dialogue: 0,0:00:58.75,0:00:59.08,VietSub,,0,0,0,,CỨU LẠI NHỮNG SINH MẠNG CÒN LẠI LẼ RA KHÔNG NÊN MẤT VÌ CHUYỆN NÀY
+Dialogue: 0,0:00:59.12,0:01:01.35,VietSub,,0,0,0,,CỨU XONG NGƯỜI CỦA NGƯƠI RỒI CỨU NGƯỜI CỦA TA.

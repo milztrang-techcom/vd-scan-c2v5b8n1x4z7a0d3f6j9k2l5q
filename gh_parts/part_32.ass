@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.20,VietSub,,0,0,0,,Ở GÓC PHỐ ĐỤNG TRÚNG NGƯỜI ĐỊNH MỆNH ĐẤY À
+Dialogue: 0,0:00:04.22,0:00:04.96,VietSub,,0,0,0,,KHÔNG!
+Dialogue: 0,0:00:05.00,0:00:07.04,VietSub,,0,0,0,,VỚI SỨC TÔI, VA VÀO SẼ KHIẾN HẮN BỊ THƯƠNG.
+Dialogue: 0,0:00:07.13,0:00:08.70,VietSub,,0,0,0,,NHƯNG NGOÀI NHỮNG CÁCH NÀY RA
+Dialogue: 0,0:00:09.07,0:00:11.30,VietSub,,0,0,0,,LÀM SAO RÚT NGẮN KHOẢNG CÁCH THÊM CHÚT NỮA ĐÂY?
+Dialogue: 0,0:00:12.96,0:00:14.26,VietSub,,0,0,0,,CHÀO MỪNG TRỞ VỀ, CƯNG.
+Dialogue: 0,0:00:14.81,0:00:17.53,VietSub,,0,0,0,,ANH MUỐN ĂN CƠM TRƯỚC HAY TẮM TRƯỚC, HOẶC LÀ LÀM GÌ TRƯỚC TIÊN
+Dialogue: 0,0:00:17.58,0:00:18.32,VietSub,,0,0,0,,HOẶC LÀ
+Dialogue: 0,0:00:19.07,0:00:20.83,VietSub,,0,0,0,,KHÔNG ĐƯỢC, KHÔNG ĐƯỢC, SẾN QUÁ.
+Dialogue: 0,0:00:22.36,0:00:23.11,VietSub,,0,0,0,,CHUYỆN LÂM VẤN NHÃ NÓI
+Dialogue: 0,0:00:24.31,0:00:25.79,VietSub,,0,0,0,,ĐỘI HÀNH ĐỘNG ĐÁNG NGẠI
+Dialogue: 0,0:00:26.90,0:00:27.27,VietSub,,0,0,0,,HẠNG LONG LỰC HINH
+Dialogue: 0,0:00:27.31,0:00:30.09,VietSub,,0,0,0,,HÌNH NHƯ HẠNG LONG LỰC KHÔNG CẨN THẬN LẠI ĂN QUÁ NHIỀU MẤT RỒI.
+Dialogue: 0,0:00:30.88,0:00:31.99,VietSub,,0,0,0,,PHẢI MAU DỌN DẸP
+Dialogue: 0,0:00:33.98,0:00:35.65,VietSub,,0,0,0,,THEO TIN NGƯỜI THẦN BÍ KIA CHO.
+Dialogue: 0,0:00:35.93,0:00:38.33,VietSub,,0,0,0,,GẦN ĐÂY TÌM ĐƯỢC NGƯỜI LIÊN QUAN TỚI NGU THANH HÀM.
+Dialogue: 0,0:00:38.43,0:00:40.52,VietSub,,0,0,0,,LẼ NÀO CÒN HUYẾT TỘC KHÁC CŨNG SỐNG SÓT HAY SAO
+Dialogue: 0,0:00:40.56,0:00:41.67,VietSub,,0,0,0,,CỨ TÌM THỬ XEM SAO.
+Dialogue: 0,0:00:42.13,0:00:45.46,VietSub,,0,0,0,,TIỂU BẰNG, CHỖ NÀY NGƯỜI TA CẤM CÂU CÁ, CẬU ĐỪNG CÓ MÀ THẢ CẦN NỮA NGHE CHƯA.
+Dialogue: 0,0:00:45.83,0:00:49.07,VietSub,,0,0,0,,SÓNG CÀNG LỚN CÁ CÀNG ĐẮT, CHÍNH LÀ ĐỂ TẬN HƯỞNG CẢM GIÁC KÍCH THÍCH NÀY.
+Dialogue: 0,0:00:49.17,0:00:50.56,VietSub,,0,0,0,,ĐỢI TÔI CÂU ĐƯỢC CÁ LỚN.
+Dialogue: 0,0:00:51.48,0:00:53.06,VietSub,,0,0,0,,VỀ NHÀ NẤU CANH CÁ CHO EM DÂU.
+Dialogue: 0,0:00:53.33,0:00:57.41,VietSub,,0,0,0,,VẬY CẬU CÂU ĐƯỢC BAO NHIÊU CON CÁ RỒI, CHÀO CẬU, TÔI ĐANG MUỐN HỎI THĂM CẬU MỘT CHÚT CHO RÕ ĐẤY.
+Dialogue: 0,0:00:58.89,0:01:02.69,VietSub,,0,0,0,,BIẾT MÌNH ĐÃ PHẠM CHUYỆN GÌ CHƯA? KHÔNG, TÔI THẬT SỰ KHÔNG BIẾT, RỐT CUỘC LÀ CHUYỆN GÌ VẬY?

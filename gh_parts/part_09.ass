@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.23,VietSub,,0,0,0,,VỐN DĨ TẦN PHONG ĐỊNH NHƯỜNG GIƯỜNG.
+Dialogue: 0,0:00:00.60,0:00:02.08,VietSub,,0,0,0,,ĐỂ MÌNH RA PHÒNG KHÁCH LÀM CƠ TRƯỞNG.
+Dialogue: 0,0:00:02.26,0:00:03.39,VietSub,,0,0,0,,KHÔNG, LÀ CƠ TRƯỞNG
+Dialogue: 0,0:00:04.18,0:00:05.29,VietSub,,0,0,0,,NÀNG ĐÒI ÔM NGỦ
+Dialogue: 0,0:00:06.29,0:00:07.03,VietSub,,0,0,0,,NHƯNG VỊ CÔNG CHÚA HUYẾT TỘC NÀY NHẤT QUYẾT ĐÒI ÔM ANH TA NGỦ.
+Dialogue: 0,0:00:09.54,0:00:10.28,VietSub,,0,0,0,,ĐÁNG BUỒN CƯỜI LẮM À?
+Dialogue: 0,0:00:10.65,0:00:12.50,VietSub,,0,0,0,,KẺ TUYỆT VỌNG
+Dialogue: 0,0:00:13.61,0:00:14.35,VietSub,,0,0,0,,TA ĐƯỜNG ĐƯỜNG LÀ CƠ TRƯỞNG NÚI AKINA.
+Dialogue: 0,0:00:15.70,0:00:16.44,VietSub,,0,0,0,,HÔM NAY PHẢI VẪN LẠC Ư?
+Dialogue: 0,0:00:16.81,0:00:17.18,VietSub,,0,0,0,,KHÔNG ĐƯỢC.
+Dialogue: 0,0:00:17.55,0:00:18.29,VietSub,,0,0,0,,TA SẼ TRỞ THÀNH CAO THỦ MA CÀ RỒNG.
+Dialogue: 0,0:00:18.33,0:00:19.17,VietSub,,0,0,0,,KHÔNG ĐI ĐÂU
+Dialogue: 0,0:00:19.22,0:00:19.96,VietSub,,0,0,0,,TA ĐÂY SẼ TRỞ THÀNH CAO THỦ
+Dialogue: 0,0:00:21.07,0:00:21.44,VietSub,,0,0,0,,ĐỪNG!
+Dialogue: 0,0:00:21.81,0:00:22.18,VietSub,,0,0,0,,ĐỪNG ĐI!
+Dialogue: 0,0:00:28.48,0:00:28.81,VietSub,,0,0,0,,HUYNH ĐỆ.
+Dialogue: 0,0:00:28.85,0:00:29.59,VietSub,,0,0,0,,NGƯƠI THƠM THẬT ĐẤY
+Dialogue: 0,0:00:30.33,0:00:31.07,VietSub,,0,0,0,,TỐI CẬU NO RỒI MÀ
+Dialogue: 0,0:00:32.59,0:00:33.61,VietSub,,0,0,0,,TA ĂN TRÁNG MIỆNG
+Dialogue: 0,0:00:33.66,0:00:35.14,VietSub,,0,0,0,,CON GÁI CÓ TỚI HAI CÁI DẠ DÀY ĐẤY
+Dialogue: 0,0:00:35.51,0:00:36.62,VietSub,,0,0,0,,MỘT BỮA ĂN CHÍNH.
+Dialogue: 0,0:00:36.99,0:00:38.47,VietSub,,0,0,0,,CÁI KIA LÀ ĐỒ NGỌT
+Dialogue: 0,0:00:38.84,0:00:39.21,VietSub,,0,0,0,,CÒN BÂY GIỜ
+Dialogue: 0,0:00:39.95,0:00:41.43,VietSub,,0,0,0,,TA THƯỞNG THỨC MÓN NGỌT ĐÂY.
+Dialogue: 0,0:00:46.13,0:00:46.83,VietSub,,0,0,0,,CẮN MAU
+Dialogue: 0,0:00:46.88,0:00:48.36,VietSub,,0,0,0,,TOANG
+Dialogue: 0,0:00:49.84,0:00:50.21,VietSub,,0,0,0,,CHẾT TIỆT ĐÂU PHẢI CHƠI KIỂU NÀY
+Dialogue: 0,0:00:50.32,0:00:51.57,VietSub,,0,0,0,,LÂU LÂU HẸN HÒ TẶNG QUÀ
+Dialogue: 0,0:00:51.94,0:00:53.61,VietSub,,0,0,0,,SAO CẬU ĐÁNH RA KẾT CỤC XẤU VẬY
+Dialogue: 0,0:00:54.03,0:00:55.14,VietSub,,0,0,0,,NGƯƠI PHẢI NÓI CHUYỆN VỚI TA TRƯỚC, NHÉ?
+Dialogue: 0,0:00:55.51,0:00:56.25,VietSub,,0,0,0,,TĂNG HẢO CẢM CỦA TA.
+Dialogue: 0,0:00:56.62,0:00:57.36,VietSub,,0,0,0,,HẸN HÒ
+Dialogue: 0,0:00:58.10,0:00:58.43,VietSub,,0,0,0,,TRÒ CHUYỆN VÀ TẶNG QUÀ.
+Dialogue: 0,0:00:58.47,0:01:00.69,VietSub,,0,0,0,,RỒI VÀO DỊP LỄ ĐẶC BIỆT, QUAY LẠI TƯƠNG TÁC ĐẶC BIỆT CHÚT.

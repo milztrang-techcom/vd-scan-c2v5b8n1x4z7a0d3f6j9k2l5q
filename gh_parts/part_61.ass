@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.47,VietSub,,0,0,0,,TA VÔ ĐỊCH!
+Dialogue: 0,0:00:00.89,0:00:01.60,VietSub,,0,0,0,,TÔI ĐẸP TRAI CHẾT ĐI ĐƯỢC.
+Dialogue: 0,0:00:01.64,0:00:02.01,VietSub,,0,0,0,,DÃ SỬ 3.
+Dialogue: 0,0:00:03.12,0:00:03.49,VietSub,,0,0,0,,CÒN LÂM VẤN NHÃ.
+Dialogue: 0,0:00:06.94,0:00:09.26,VietSub,,0,0,0,,HAI NGƯỜI YẾU QUÁ, NHÌN TA ĐÂY, CHẲNG CÓ VIỆC GÌ CẢ.
+Dialogue: 0,0:00:09.31,0:00:10.05,VietSub,,0,0,0,,HẮT XÌ!
+Dialogue: 0,0:00:10.42,0:00:10.79,VietSub,,0,0,0,,NGOÀI BẢY
+Dialogue: 0,0:00:12.69,0:00:14.91,VietSub,,0,0,0,,CÔNG CHÚA HUYẾT TỘC THÔNG MINH, NĂNG LỰC LÀ...
+Dialogue: 0,0:00:15.19,0:00:16.20,VietSub,,0,0,0,,SỨC RẤT LỚN
+Dialogue: 0,0:00:17.50,0:00:19.63,VietSub,,0,0,0,,CÒN TÊN CÂU CHUYỆN CỔ TÍCH NÀY THÌ ĐƯỢC GỌI LÀ
+Dialogue: 0,0:00:20.09,0:00:22.13,VietSub,,0,0,0,,BẠCH TUYẾT CÔNG CHÚA CÙNG BẢY VỊ THẦN NHỎ
+Dialogue: 0,0:00:22.59,0:00:25.83,VietSub,,0,0,0,,CĂN BẢN KHÔNG CÓ CÂU CHUYỆN CỔ TÍCH NÀO NHƯ THẾ ĐÓ, NGƯƠI CHỈ LÀ SỢ HÃI THÔI
+Dialogue: 0,0:00:26.30,0:00:28.06,VietSub,,0,0,0,,LẠI Ở ĐÓ LẨM BẨM LẢM NHẢM CÁI GÌ THẾ
+Dialogue: 0,0:00:28.61,0:00:28.98,VietSub,,0,0,0,,ĂN
+Dialogue: 0,0:00:29.54,0:00:30.83,VietSub,,0,0,0,,MÓN NÀY TA CHỌN KỸ LẮM
+Dialogue: 0,0:00:31.39,0:00:32.69,VietSub,,0,0,0,,NÓI LÀ AI CŨNG LÀM ĐƯỢC
+Dialogue: 0,0:00:33.24,0:00:35.56,VietSub,,0,0,0,,NHƯNG BỘ PHIM CHÚNG TA CÓ MẤY AI BÌNH THƯỜNG ĐÂU
+Dialogue: 0,0:00:35.74,0:00:38.57,VietSub,,0,0,0,,NGHĨ THOÁNG ĐI, CẬU ĐANG GÓP PHẦN VÀO TAY NGHỀ NẤU ĂN CỦA TIỂU THƯ
+Dialogue: 0,0:00:38.61,0:00:39.54,VietSub,,0,0,0,,NÓI THẾ LÀ SAO
+Dialogue: 0,0:00:39.91,0:00:41.30,VietSub,,0,0,0,,LẦN ĐÓ ĂN MỘT MIẾNG LÀ GỤC.
+Dialogue: 0,0:00:42.22,0:00:43.52,VietSub,,0,0,0,,HÔM QUA ĂN CẢ BÁT GỤC.
+Dialogue: 0,0:00:44.17,0:00:46.67,VietSub,,0,0,0,,CHỨNG TỎ TIỂU THƯ LẦN NÀO CŨNG TIẾN BỘ, NÓI CÁCH KHÁC.
+Dialogue: 0,0:00:47.41,0:00:48.15,VietSub,,0,0,0,,NGẤT THÊM
+Dialogue: 0,0:00:48.89,0:00:49.72,VietSub,,0,0,0,,CÀNG TỐT.
+Dialogue: 0,0:00:50.37,0:00:52.04,VietSub,,0,0,0,,TAY NGHỀ NẤU ĂN CÀNG NGÀY CÀNG KÉM.
+Dialogue: 0,0:00:53.20,0:00:53.94,VietSub,,0,0,0,,HẾT CHIÊU RỒI.
+Dialogue: 0,0:00:53.98,0:00:55.46,VietSub,,0,0,0,,DẤU BẰNG LÀ DÙNG KIỂU ĐÓ À?
+Dialogue: 0,0:00:56.48,0:00:58.52,VietSub,,0,0,0,,THÔI, THÀ ĐAU MỘT LẦN CÒN HƠN ĐAU DAI DẲNG.
+Dialogue: 0,0:00:58.89,0:00:59.63,VietSub,,0,0,0,,LÀM LUÔN

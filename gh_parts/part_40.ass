@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.09,0:00:02.50,VietSub,,0,0,0,,THẾ CHẲNG PHẢI VẪN LÀ LƯỜI SAO, ANH BẰNG BIẾT KHÔNG
+Dialogue: 0,0:00:02.78,0:00:04.81,VietSub,,0,0,0,,SỐ LẦN NHỊN ĐƯỢC TRONG ĐỜI NGƯỜI LÀ CÓ HẠN
+Dialogue: 0,0:00:05.30,0:00:08.70,VietSub,,0,0,0,,KHÔNG ĐƯỢC
+Dialogue: 0,0:00:08.98,0:00:09.81,VietSub,,0,0,0,,NHỊN CẢ RỒI
+Dialogue: 0,0:00:10.19,0:00:12.22,VietSub,,0,0,0,,BÂY GIỜ BẬT CƯỜI CHẲNG PHẢI MẤT MẶT LẮM SAO
+Dialogue: 0,0:00:12.59,0:00:15.56,VietSub,,0,0,0,,CÂU BA: LÀM THẾ NÀO DÙNG BA CÂU NÓI KHIẾN ĐỐI PHƯƠNG ẤM ÁP CẢ NGÀY
+Dialogue: 0,0:00:15.93,0:00:18.24,VietSub,,0,0,0,,MỘT, MẶT TRONG ẢNH TỰ CHỤP CỦA CẬU SAO TO ĐẾN VẬY
+Dialogue: 0,0:00:18.43,0:00:20.46,VietSub,,0,0,0,,HAI, ĐẾ GIÀY CỦA CẬU SAO LẠI DÀY ĐẾN NHƯ VẬY
+Dialogue: 0,0:00:20.93,0:00:22.87,VietSub,,0,0,0,,BA, UỐNG NHIỀU NƯỚC NÓNG CHẮC CHẮN ĐỦ ẤM
+Dialogue: 0,0:00:23.24,0:00:24.62,VietSub,,0,0,0,,NHÌN RA LÀ ẤM LẮM RỒI ĐÓ
+Dialogue: 0,0:00:25.29,0:00:25.84,VietSub,,0,0,0,,CHỊ ƠI
+Dialogue: 0,0:00:26.11,0:00:28.06,VietSub,,0,0,0,,SAO CẬU ĐỎ THẾ, TINH THẦN PHẤN CHẤN HẲN
+Dialogue: 0,0:00:28.33,0:00:30.00,VietSub,,0,0,0,,SAO CẬU THÀNH ĐỘI TRƯỞNG ĐẦU LỬA
+Dialogue: 0,0:00:30.56,0:00:32.96,VietSub,,0,0,0,,BỊ HỆ THỐNG NGÔN NGỮ SẤM SÉT CỦA AI ĐÓ SƯỞI ẤM CẢ RỒI
+Dialogue: 0,0:00:33.15,0:00:36.02,VietSub,,0,0,0,,TRỜI HƠI NÓNG, MUỐN XUỐNG SÔNG CÙNG KHUẤT NGUYÊN ÔN CHUYỆN XƯA.
+Dialogue: 0,0:00:36.11,0:00:37.41,VietSub,,0,0,0,,HỢP LÝ KHÔNG?
+Dialogue: 0,0:00:37.87,0:00:41.02,VietSub,,0,0,0,,CHUYỆN NÀY ANH BẰNG RÀNH LẮM, ANH ẤY CÂU ĐƯỢC ĐỦ THỨ, CHỈ TRỪ CÁ RA.
+Dialogue: 0,0:00:42.22,0:00:45.37,VietSub,,0,0,0,,CẢ BA CÂU ĐỀU ĐÚNG, CHÚC MỪNG CẬU TẦN PHONG NHÀ TA GIÀNH CHIẾN THẮNG.
+Dialogue: 0,0:00:46.39,0:00:48.33,VietSub,,0,0,0,,NƯỚC NÓNG HẢ, ẤM ĐƯỢC MỘT NGÀY THÔI À?
+Dialogue: 0,0:00:48.89,0:00:50.46,VietSub,,0,0,0,,NHÌN VÀO MẮT TA RỒI TRẢ LỜI ĐI.
+Dialogue: 0,0:00:51.39,0:00:54.07,VietSub,,0,0,0,,GIẢNG HÒA NHÉ? TA ĐANG GIẬN ĐẾN MỨC SẮP BỊ THIẾU MÁU RỒI.
+Dialogue: 0,0:00:54.54,0:00:55.74,VietSub,,0,0,0,,NGƯƠI BIẾT TA MUỐN GÌ.
+Dialogue: 0,0:00:57.04,0:00:59.44,VietSub,,0,0,0,,BỌN HỌ QUAY VỀ ĐỂ LÀM GÌ THÌ TA CŨNG CHẲNG BIẾT NỮA.

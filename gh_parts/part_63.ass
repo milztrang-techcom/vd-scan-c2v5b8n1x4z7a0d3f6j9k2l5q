@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000000,1,1,0,0,63,100,0,0,1,3,2,2,40,40,77,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.28,VietSub,,0,0,0,,HẾT CÁCH VỚI ÔNG.
+Dialogue: 0,0:00:00.74,0:00:01.11,VietSub,,0,0,0,,YÊN
+Dialogue: 0,0:00:02.64,0:00:03.38,VietSub,,0,0,0,,NHÌN KÌA
+Dialogue: 0,0:00:03.52,0:00:04.81,VietSub,,0,0,0,,Ở NƠI TRỜI SAO XA XÔI
+Dialogue: 0,0:00:05.00,0:00:06.39,VietSub,,0,0,0,,TỪNG CÓ MỘT CHUYỆN RẤT ĐẸP
+Dialogue: 0,0:00:07.92,0:00:08.29,VietSub,,0,0,0,,NHẠC THIẾU NHI ỔN
+Dialogue: 0,0:00:14.81,0:00:16.85,VietSub,,0,0,0,,CÁI GÌ THẾ CÁI GÌ THẾ BỌN NGƯỜI ĐÃ ĐÁNH TỚI
+Dialogue: 0,0:00:19.07,0:00:21.48,VietSub,,0,0,0,,TRONG VŨ TRỤ QUAN SÁT ĐƯỢC CÓ TIỂU THẾ GIỚI NÀY KHÔNG
+Dialogue: 0,0:00:22.31,0:00:23.89,VietSub,,0,0,0,,ĐỂ TA XEM ĐÃ XẢY RA CHUYỆN GÌ
+Dialogue: 0,0:00:25.74,0:00:26.57,VietSub,,0,0,0,,LÀM GÌ THẾ
+Dialogue: 0,0:00:28.24,0:00:30.28,VietSub,,0,0,0,,GẦN NHƯ ĐÃ SỤP ĐỔ ĐẾN MỨC VÔ PHƯƠNG CỨU CHỮA
+Dialogue: 0,0:00:30.46,0:00:32.96,VietSub,,0,0,0,,NGƯỜI QUẢN LÝ TRẬT TỰ CỦA THẾ GIỚI NÀY GẶP CHUYỆN CHƯA
+Dialogue: 0,0:00:35.98,0:00:36.35,VietSub,,0,0,0,,THÔI
+Dialogue: 0,0:00:36.73,0:00:37.20,VietSub,,0,0,0,,KỆ
+Dialogue: 0,0:00:38.51,0:00:38.99,VietSub,,0,0,0,,ỔN?
+Dialogue: 0,0:00:40.65,0:00:43.24,VietSub,,0,0,0,,CỐ CHỊU ĐỰNG, TA NHẤT ĐỊNH SẼ CỨU CON RA KHỎI ĐÂY, ĐỪNG SỢ.
+Dialogue: 0,0:00:43.70,0:00:45.74,VietSub,,0,0,0,,THẬT LÀ CÔ BÉ DŨNG CẢM LƯƠNG THIỆN BIẾT MẤY!
+Dialogue: 0,0:00:48.75,0:00:49.49,VietSub,,0,0,0,,KHÔNG ỔN
+Dialogue: 0,0:00:53.94,0:00:55.42,VietSub,,0,0,0,,HÓA RA BÂY GIỜ NÊN NÓI NHỮNG CHUYỆN NÀY
+Dialogue: 0,0:00:55.93,0:00:57.78,VietSub,,0,0,0,,KHÔNG ĐÚNG RỒI, ĐẶT NHẦM MẤT RỒI!
+Dialogue: 0,0:00:58.20,0:00:58.94,VietSub,,0,0,0,,KHỤ KHỤ
+Dialogue: 0,0:00:59.54,0:01:02.31,VietSub,,0,0,0,,CÔ GÁI À, TA ĐÃ THẤY HÀNH ĐỘNG DŨNG CẢM CỦA CON, THẬT ĐÁNG KHEN!
