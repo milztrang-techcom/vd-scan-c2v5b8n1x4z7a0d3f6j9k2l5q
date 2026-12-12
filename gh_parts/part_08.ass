@@ -12,32 +12,193 @@ Style: VietSub,DejaVu Sans Condensed,30,&H00F7F6F7,&H000000FF,&H00020204,&H80000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:00.20,VietSub,,0,0,0,,NÊN MỚI GỌI LÀ SÔNG MẸ
-Dialogue: 0,0:00:05.05,0:00:06.16,VietSub,,0,0,0,,NƯỚC NÀY LỚN QUÁ ĐI
-Dialogue: 0,0:00:06.53,0:00:06.90,VietSub,,0,0,0,,HỪ.
-Dialogue: 0,0:00:07.27,0:00:08.75,VietSub,,0,0,0,,CÁC NGƯƠI ĐÚNG LÀ YẾU ĐI THẬT RỒI.
-Dialogue: 0,0:00:09.12,0:00:09.87,VietSub,,0,0,0,,LŨ NHÓC CON.
-Dialogue: 0,0:00:11.29,0:00:12.77,VietSub,,0,0,0,,MẤY TRĂM TRIỆU NĂM
-Dialogue: 0,0:00:14.12,0:00:14.87,VietSub,,0,0,0,,ĐANG TUNG TĂNG TRONG LÒNG ĐẠI DƯƠNG ĐÂY.
-Dialogue: 0,0:00:15.24,0:00:17.46,VietSub,,0,0,0,,MÁ ƠI, ĐÓ LÀ CON GÌ VẬY?
-Dialogue: 0,0:00:17.83,0:00:18.20,VietSub,,0,0,0,,NHỮNG THỨ ĐÓ ĐỀU LÀ...
-Dialogue: 0,0:00:18.33,0:00:19.63,VietSub,,0,0,0,,MA VƯƠNG GỌI TA LÀ MẸ
-Dialogue: 0,0:00:20.19,0:00:21.30,VietSub,,0,0,0,,KHÔNG NỠ BỎ CÁC CON
-Dialogue: 0,0:00:22.04,0:00:22.78,VietSub,,0,0,0,,SỢ NƯỚC À
-Dialogue: 0,0:00:23.70,0:00:25.46,VietSub,,0,0,0,,BỊ ĐÁNH ĐẾN GỌI TA LÀ MẸ, CÒN GÌ NỮA
-Dialogue: 0,0:00:27.27,0:00:28.01,VietSub,,0,0,0,,SÁU TRĂM SÁU MƯƠI SÁU.
-Dialogue: 0,0:00:28.38,0:00:29.12,VietSub,,0,0,0,,LÀ LÃO LÀNG ĐẤY.
-Dialogue: 0,0:00:31.44,0:00:33.29,VietSub,,0,0,0,,SÔNG MẸ GIAO CẬU ĐÓ
-Dialogue: 0,0:00:34.77,0:00:35.51,VietSub,,0,0,0,,ĐIỀU NÀY THẬT SỰ ĐÚNG.
-Dialogue: 0,0:00:35.88,0:00:36.62,VietSub,,0,0,0,,ĐÚNG KHÔNG NHỈ
-Dialogue: 0,0:00:37.00,0:00:37.74,VietSub,,0,0,0,,KHÔNG ĐÚNG ĐÂU NHỈ?
-Dialogue: 0,0:00:39.22,0:00:39.59,VietSub,,0,0,0,,HẾT CÁCH RỒI.
-Dialogue: 0,0:00:40.78,0:00:41.48,VietSub,,0,0,0,,ĐÚNG VẬY
-Dialogue: 0,0:00:43.61,0:00:46.39,VietSub,,0,0,0,,TẠI SAO SO VỚI HẮN, TA LẠI THẤY MÌNH CÒN GIỐNG CON NGƯỜI HƠN
-Dialogue: 0,0:00:46.44,0:00:47.55,VietSub,,0,0,0,,NGƯƠI CÒN LỜI NÀO ĐỂ PHẢN BÁC KHÔNG?
-Dialogue: 0,0:00:47.92,0:00:48.29,VietSub,,0,0,0,,HẾT NÓI LUÔN
-Dialogue: 0,0:00:48.33,0:00:52.04,VietSub,,0,0,0,,TẦN PHONG NẰM TRÊN GIƯỜNG, CÁNH TAY BỊ NGU THANH HÀM ÔM CHẶT LẤY KHÔNG CHỊU BUÔNG RA ĐÂU
-Dialogue: 0,0:00:53.05,0:00:53.61,VietSub,,0,0,0,,ĐÊM
-Dialogue: 0,0:00:54.42,0:00:55.11,VietSub,,0,0,0,,HẮN NẰM
-Dialogue: 0,0:00:55.55,0:00:57.59,VietSub,,0,0,0,,CÁNH TAY BỊ NGU THANH HÀM ÔM CHẶT KHÔNG RỜI
-Dialogue: 0,0:00:58.38,0:01:00.23,VietSub,,0,0,0,,VỐN DĨ TẦN PHONG ĐỊNH NHƯỜNG GIƯỜNG.
+Dialogue: 0,0:00:00.00,0:00:00.04,VietSub,,0,0,0,,Ý GÌ THẾ
+Dialogue: 0,0:00:00.02,0:00:01.48,VietSub,,0,0,0,,THẾ CHẲNG PHẢI VẪN LÀ LƯỜI À
+Dialogue: 0,0:00:01.52,0:00:02.48,VietSub,,0,0,0,,ANH BẰNG, ANH BIẾT KHÔNG
+Dialogue: 0,0:00:02.52,0:00:04.98,VietSub,,0,0,0,,ĐỜI NGƯỜI SỐ LẦN GỒNG GIỮ ĐƯỢC LÀ CÓ HẠN
+Dialogue: 0,0:00:05.02,0:00:07.98,VietSub,,0,0,0,,GIỜ CÒN NHỎ THÌ ĐỠ, VỀ GIÀ SẼ THÀNH BOM PHÂN
+Dialogue: 0,0:00:08.02,0:00:08.98,VietSub,,0,0,0,,KHÔNG ĐƯỢC
+Dialogue: 0,0:00:09.02,0:00:09.98,VietSub,,0,0,0,,PHÂN THÌ ĐÃ PHÂN RỒI
+Dialogue: 0,0:00:10.02,0:00:12.48,VietSub,,0,0,0,,GIỜ MÀ BỎ GỒNG THÌ CHẲNG PHẢI RẤT MẤT MẶT SAO
+Dialogue: 0,0:00:12.52,0:00:13.48,VietSub,,0,0,0,,CÂU THỨ BA: DÃ SỬ
+Dialogue: 0,0:00:13.52,0:00:15.98,VietSub,,0,0,0,,LÀM SAO DÙNG BA CÂU SƯỞI ẤM ĐỐI PHƯƠNG CẢ NGÀY — DÃ SỬ
+Dialogue: 0,0:00:16.02,0:00:18.48,VietSub,,0,0,0,,MỘT: MẶT CẬU TRONG ẢNH SELFIE SAO TO THẾ
+Dialogue: 0,0:00:18.52,0:00:20.52,VietSub,,0,0,0,,HAI: ĐẾ GIÀY CẬU SAO DÀY THẾ
+Dialogue: 0,0:00:21.02,0:00:21.98,VietSub,,0,0,0,,BA: UỐNG NHIỀU NƯỚC NÓNG VÀO
+Dialogue: 0,0:00:22.02,0:00:22.98,VietSub,,0,0,0,,ĐẢM BẢO ĐỦ ẤM
+Dialogue: 0,0:00:23.02,0:00:23.98,VietSub,,0,0,0,,NHÌN RA ĐƯỢC ĐẤY
+Dialogue: 0,0:00:24.02,0:00:24.98,VietSub,,0,0,0,,ẤM LẮM RỒI @TINH
+Dialogue: 0,0:00:25.02,0:00:25.98,VietSub,,0,0,0,,CHỊ EM ƠI
+Dialogue: 0,0:00:26.02,0:00:26.98,VietSub,,0,0,0,,SAO CẬU ĐỎ THẾ
+Dialogue: 0,0:00:27.02,0:00:28.48,VietSub,,0,0,0,,TINH THẦN PHẤN CHẤN
+Dialogue: 0,0:00:28.52,0:00:30.48,VietSub,,0,0,0,,THẾ SAO CẬU THÀNH ĐỘI TRƯỞNG ĐẦU LỬA RỒI
+Dialogue: 0,0:00:30.52,0:00:32.98,VietSub,,0,0,0,,BỊ HỆ THỐNG NGÔN NGỮ SẤM SÉT CỦA AI ĐÓ SƯỞI ẤM MẤT RỒI
+Dialogue: 0,0:00:33.02,0:00:33.98,VietSub,,0,0,0,,HƠI BỐC LỬA RỒI
+Dialogue: 0,0:00:34.02,0:00:36.48,VietSub,,0,0,0,,MUỐN XUỐNG SÔNG ÔN CHUYỆN VỚI KHUẤT NGUYÊN
+Dialogue: 0,0:00:36.52,0:00:37.48,VietSub,,0,0,0,,XUỐNG SÔNG À
+Dialogue: 0,0:00:37.52,0:00:38.98,VietSub,,0,0,0,,CHUYỆN NÀY ANH BẰNG RÀNH LẮM
+Dialogue: 0,0:00:39.02,0:00:41.02,VietSub,,0,0,0,,ANH TA NGOÀI CÁ RA THÌ CÂU ĐƯỢC ĐỦ THỨ
+Dialogue: 0,0:00:42.02,0:00:43.02,VietSub,,0,0,0,,BA CÂU ĐÚNG CẢ
+Dialogue: 0,0:00:43.52,0:00:45.52,VietSub,,0,0,0,,CHÚC MỪNG CẬU EM TẦN PHONG GIÀNH CHIẾN THẮNG — GẠO SỐNG
+Dialogue: 0,0:00:46.52,0:00:47.48,VietSub,,0,0,0,,V业 — NƯỚC NÓNG ĐÚNG KHÔNG
+Dialogue: 0,0:00:47.52,0:00:48.48,VietSub,,0,0,0,,SƯỞI ẤM CẢ NGÀY ĐÚNG KHÔNG — 业
+Dialogue: 0,0:00:48.52,0:00:49.48,VietSub,,0,0,0,,NHÌN VÀO MẮT TÔI
+Dialogue: 0,0:00:49.52,0:00:50.48,VietSub,,0,0,0,,TRẢ LỜI TÔI
+Dialogue: 0,0:00:50.52,0:00:51.48,VietSub,,0,0,0,,HỪ
+Dialogue: 0,0:00:51.52,0:00:52.48,VietSub,,0,0,0,,CÓ THỂ HÒA GIẢI KHÔNG
+Dialogue: 0,0:00:52.52,0:00:54.02,VietSub,,0,0,0,,GIỜ TÔI HƠI TỨC ĐẾN MỨC THIẾU MÁU
+Dialogue: 0,0:00:54.52,0:00:56.02,VietSub,,0,0,0,,CÔ BIẾT TÔI ĐỊNH LÀM GÌ MÀ
+Dialogue: 0,0:00:56.52,0:00:56.98,VietSub,,0,0,0,,HAI
+Dialogue: 0,0:00:57.02,0:00:57.98,VietSub,,0,0,0,,BỌN HỌ QUAY VỀ ĐỂ LÀM GÌ
+Dialogue: 0,0:00:58.02,0:00:59.48,VietSub,,0,0,0,,KHÔNG BIẾT NỮA
+Dialogue: 0,0:00:59.52,0:01:00.98,VietSub,,0,0,0,,TIỂU THƯ ĐỢI TÔI VỚI
+Dialogue: 0,0:01:01.02,0:01:02.48,VietSub,,0,0,0,,TIỂU THƯ
+Dialogue: 0,0:01:02.52,0:01:04.48,VietSub,,0,0,0,,ÍT NHẤT CŨNG GỌI TÊN TÔI HAI TIẾNG CHỨ
+Dialogue: 0,0:01:04.52,0:01:04.98,VietSub,,0,0,0,,L 口
+Dialogue: 0,0:01:05.02,0:01:06.02,VietSub,,0,0,0,,LẠI LÀ MỘT NGÀY HÒA BÌNH
+Dialogue: 0,0:01:06.52,0:01:07.48,VietSub,,0,0,0,,口
+Dialogue: 0,0:01:07.52,0:01:08.48,VietSub,,0,0,0,,CHẮC VẬY
+Dialogue: 0,0:01:08.52,0:01:10.98,VietSub,,0,0,0,,ĐÂY LÀ MỘT THIẾU NỮ HUYẾT TỘC ĐANG TRỪ TÀ?
+Dialogue: 0,0:01:11.02,0:01:13.48,VietSub,,0,0,0,,YÊU MA QUỶ QUÁI MAU ĐI ĐI, YÊU MA QUỶ QUÁI MAU ĐI ĐI, KÝ
+Dialogue: 0,0:01:13.52,0:01:15.48,VietSub,,0,0,0,,CÒN ĐÂY LÀ MỘT THIẾU NIÊN NÓI NĂNG KINH NGƯỜI
+Dialogue: 0,0:01:15.52,0:01:16.98,VietSub,,0,0,0,,TRÁI ĐẤT RÕ RÀNG LÀ LOLI
+Dialogue: 0,0:01:17.02,0:01:18.98,VietSub,,0,0,0,,CÔ KHÔNG THAY ĐỔI ĐƯỢC SUY NGHĨ CỦA TÔI ĐÂU
+Dialogue: 0,0:01:19.02,0:01:19.98,VietSub,,0,0,0,,TIỂU THƯ, KÝ
+Dialogue: 0,0:01:20.02,0:01:21.98,VietSub,,0,0,0,,PHƯƠNG THUỐC CŨ NÀY HÌNH NHƯ KHÔNG ĐƯỢC
+Dialogue: 0,0:01:22.02,0:01:23.98,VietSub,,0,0,0,,XEM HOẠT HÌNH CHUYỂN TẢI, XEM RA CĂN BỆNH NÀY CŨNG THEO THỜI ĐẠI
+Dialogue: 0,0:01:24.02,0:01:25.48,VietSub,,0,0,0,,O, VẬY THÌ LẤY ĐỘC TRỊ ĐỘC
+Dialogue: 0,0:01:25.52,0:01:29.48,VietSub,,0,0,0,,CẬU LÀ CHIM CÁNH CỤT GOM GÓP, CẬU LÀ CHIM CÁNH CỤT GOM GÓP
+Dialogue: 0,0:01:29.52,0:01:30.48,VietSub,,0,0,0,,CẬU LÀ AI VẬY
+Dialogue: 0,0:01:30.52,0:01:30.98,VietSub,,0,0,0,,TÔI
+Dialogue: 0,0:01:31.02,0:01:31.98,VietSub,,0,0,0,,TÔI LÀ TẦN PHONG
+Dialogue: 0,0:01:32.02,0:01:32.48,VietSub,,0,0,0,,KHÔNG ĐÚNG
+Dialogue: 0,0:01:32.52,0:01:34.02,VietSub,,0,0,0,,CẬU LÀ LĂNG CÁNH CỤT
+Dialogue: 0,0:01:34.52,0:01:35.48,VietSub,,0,0,0,,LÀM SAO ĐỂ TRỞ THÀNH NGƯỜI BÌNH THƯỜNG, TIỂU THƯ
+Dialogue: 0,0:01:35.52,0:01:36.98,VietSub,,0,0,0,,LÀM SAO ĐỂ TRỞ THÀNH NGƯỜI BÌNH THƯỜNG, CHÚNG TA LÀM THẾ NÀY THẬT SỰ CÓ ÍCH KHÔNG
+Dialogue: 0,0:01:37.02,0:01:37.98,VietSub,,0,0,0,,LÀM SAO ĐỂ TRỞ THÀNH NGƯỜI BÌNH THƯỜNG
+Dialogue: 0,0:01:38.02,0:01:38.98,VietSub,,0,0,0,,LÀM SAO ĐỂ TRỞ THÀNH NGƯỜI BÌNH THƯỜNG, TÔI CŨNG KHÔNG CHẮC LẮM
+Dialogue: 0,0:01:39.02,0:01:39.48,VietSub,,0,0,0,,LÀM SAO ĐỂ TRỞ THÀNH NGƯỜI BÌNH THƯỜNG, NHƯNG SÁCH VIẾT NHƯ VẬY
+Dialogue: 0,0:01:39.52,0:01:40.98,VietSub,,0,0,0,,NHƯNG SÁCH VIẾT NHƯ VẬY, LÀM SAO ĐỂ TRỞ THÀNH NGƯỜI BÌNH THƯỜNG
+Dialogue: 0,0:01:41.02,0:01:41.48,VietSub,,0,0,0,,LÀM SAO ĐỂ TRỞ THÀNH NGƯỜI BÌNH THƯỜNG, THỬ XEM
+Dialogue: 0,0:01:41.52,0:01:41.98,VietSub,,0,0,0,,ĐƯỢC RỒI, LÀM SAO ĐỂ TRỞ THÀNH NGƯỜI BÌNH THƯỜNG
+Dialogue: 0,0:01:42.02,0:01:43.48,VietSub,,0,0,0,,NÓI CHỨ TẠI SAO NGÀI LẠI LÀM VẬY
+Dialogue: 0,0:01:43.52,0:01:44.52,VietSub,,0,0,0,,NÓI CHỨ TẠI SAO NGÀI LẠI LÀM VẬY, LÀM SAO ĐỂ TRỞ THÀNH NGƯỜI BÌNH THƯỜNG
+Dialogue: 0,0:01:45.02,0:01:46.98,VietSub,,0,0,0,,VƯƠNG MỘC ĐỘNG, CHỐNG SAO CHÉP, CHẲNG PHẢI TẠI HAI NGƯỜI TỐI QUA THẦN THÁNH QUÁ SAO
+Dialogue: 0,0:01:47.02,0:01:47.48,VietSub,,0,0,0,,SINH MỄ ĐỘNG
+Dialogue: 0,0:01:47.52,0:01:47.98,VietSub,,0,0,0,,SINH LAI LỆ
+Dialogue: 0,0:01:48.02,0:01:48.52,VietSub,,0,0,0,,MỘC
+Dialogue: 0,0:01:53.02,0:01:53.98,VietSub,,0,0,0,,CÔNG CHÚA NHỎ
+Dialogue: 0,0:01:54.02,0:01:55.52,VietSub,,0,0,0,,VẪN CÒN XEM ĐIỆN THOẠI À
+Dialogue: 0,0:01:56.02,0:01:57.48,VietSub,,0,0,0,,ĐẾN GIỜ ĐI NGỦ RỒI
+Dialogue: 0,0:01:57.52,0:01:58.48,VietSub,,0,0,0,,NẾU THỨC KHUYA
+Dialogue: 0,0:01:58.52,0:02:00.02,VietSub,,0,0,0,,DA SẼ XẤU ĐI ĐẤY
+Dialogue: 0,0:02:00.52,0:02:01.98,VietSub,,0,0,0,,L CẢNH CÁO CUỐI CÙNG
+Dialogue: 0,0:02:02.02,0:02:03.02,VietSub,,0,0,0,,NẾU CẬU CÒN KHÔNG NGỦ
+Dialogue: 0,0:02:03.52,0:02:04.52,VietSub,,0,0,0,,THÌ CHÚNG TA SẼ
+Dialogue: 0,0:02:05.02,0:02:06.02,VietSub,,0,0,0,,NHẢY MÚA ĐẤY
+Dialogue: 0,0:02:07.02,0:02:07.48,VietSub,,0,0,0,,PHÚC
+Dialogue: 0,0:02:07.52,0:02:07.98,VietSub,,0,0,0,,VẰN NHA AI NHA
+Dialogue: 0,0:02:08.02,0:02:08.48,VietSub,,0,0,0,,MUỖI NHA AI NHA
+Dialogue: 0,0:02:08.52,0:02:10.02,VietSub,,0,0,0,,L ĐẠI TIỂU THƯ KHÔNG NGĂN NỔI
+Dialogue: 0,0:02:13.52,0:02:13.98,VietSub,,0,0,0,,THẬT HẾT CÁCH NHỈ JART23W IJAAT23W
+Dialogue: 0,0:02:14.02,0:02:14.52,VietSub,,0,0,0,,THẬT HẾT CÁCH NHỈ
+Dialogue: 0,0:02:18.02,0:02:19.52,VietSub,,0,0,0,,ĐẠI TIỂU THƯ KHÔNG NGĂN NỔI
+Dialogue: 0,0:02:22.52,0:02:24.02,VietSub,,0,0,0,,THẬT HẾT CÁCH NHỈ
+Dialogue: 0,0:02:27.02,0:02:27.98,VietSub,,0,0,0,,TIỂU THƯ KHÔNG THỂ NGĂN CẢN
+Dialogue: 0,0:02:28.02,0:02:28.52,VietSub,,0,0,0,,VĂN
+Dialogue: 0,0:02:29.52,0:02:29.98,VietSub,,0,0,0,,VĂN
+Dialogue: 0,0:02:30.02,0:02:32.02,VietSub,,0,0,0,,SỐ H LẠI ĐANG CHƠI ĐIỆN THOẠI À
+Dialogue: 0,0:02:35.02,0:02:36.02,VietSub,,0,0,0,,TIME TO BED GOTOL LÀ ĐẾN GIỜ ĐI NGỦ RỒI
+Dialogue: 0,0:02:36.52,0:02:37.48,VietSub,,0,0,0,,ĐẸP
+Dialogue: 0,0:02:37.52,0:02:37.98,VietSub,,0,0,0,,ĐẸP 3
+Dialogue: 0,0:02:38.02,0:02:38.98,VietSub,,0,0,0,,ĐẸP
+Dialogue: 0,0:02:39.02,0:02:41.02,VietSub,,0,0,0,,DA ĐẸP RỒI CŨNG SẼ XẤU ĐI
+Dialogue: 0,0:02:43.52,0:02:44.48,VietSub,,0,0,0,,THẬT HẾT CÁCH RỒI
+Dialogue: 0,0:02:44.52,0:02:46.02,VietSub,,0,0,0,,NGÔ SỐ 2 TIỂU THƯ KHÔNG THỂ NGĂN CẢN
+Dialogue: 0,0:02:47.02,0:02:48.52,VietSub,,0,0,0,,TÔI SỐNG ĐẾN HẾT RỒI
+Dialogue: 0,0:02:49.02,0:02:49.98,VietSub,,0,0,0,,CẬU TA LÀ THẦN NHÂN THÌ THÔI BỎ QUA
+Dialogue: 0,0:02:50.02,0:02:51.48,VietSub,,0,0,0,,SAO LẠI BIẾN THÀNH... CẬU CŨNG BỊ LÂY RỒI À
+Dialogue: 0,0:02:51.52,0:02:51.98,VietSub,,0,0,0,,SAO LẠI BIẾN THÀNH TIỂU THƯ
+Dialogue: 0,0:02:52.02,0:02:54.48,VietSub,,0,0,0,,CÂU NÀY CÔ CŨNG CÓ THỂ TỰ NÓI VỚI MÌNH ĐƯỢC
+Dialogue: 0,0:02:54.52,0:02:55.52,VietSub,,0,0,0,,M LỜI NÀY LÀ SAO
+Dialogue: 0,0:02:56.02,0:02:57.98,VietSub,,0,0,0,,HOẠT HÌNH SINH NHIỄM... CẬU THỬ NHỚ LẠI CUỘC GỌI HÔM QUA TÔI GỌI CẬU DẬY ĐI
+Dialogue: 0,0:02:58.02,0:02:58.48,VietSub,,0,0,0,,SINH NHIỄM
+Dialogue: 0,0:02:58.52,0:02:59.02,VietSub,,0,0,0,,HOẠT HÌNH SINH NHIỄM 3
+Dialogue: 0,0:03:00.52,0:03:01.02,VietSub,,0,0,0,,KIỂU 8
+Dialogue: 0,0:03:02.02,0:03:02.98,VietSub,,0,0,0,,NÀY
+Dialogue: 0,0:03:03.02,0:03:03.48,VietSub,,0,0,0,,VẠN CỨ VẬN... CƯNG ƠI
+Dialogue: 0,0:03:03.52,0:03:03.98,VietSub,,0,0,0,,CƯNG ƠI
+Dialogue: 0,0:03:04.02,0:03:05.98,VietSub,,0,0,0,,CẶP SÁCH ĐÃ LẤY RA RÃ ĐÔNG RỒI
+Dialogue: 0,0:03:06.02,0:03:08.48,VietSub,,0,0,0,,SỮA VỪA ĐẶT Ở BAN CÔNG HÂM NÓNG XONG
+Dialogue: 0,0:03:08.52,0:03:10.98,VietSub,,0,0,0,,CHỊ THIẾN NHI ĐÃ ĐI HỌC MẪU GIÁO RỒI
+Dialogue: 0,0:03:11.02,0:03:12.48,VietSub,,0,0,0,,À KHÔNG KHÔNG
+Dialogue: 0,0:03:12.52,0:03:14.48,VietSub,,0,0,0,,TÔI KHÔNG CÓ NGỦ NƯỚNG TRÊN SOFA
+Dialogue: 0,0:03:14.52,0:03:16.98,VietSub,,0,0,0,,TÔI TÔI TÔI ĐANG TƯỚI HOA QUÉT ĐẤT ĐÂY
+Dialogue: 0,0:03:17.02,0:03:19.48,VietSub,,0,0,0,,LÁT NỮA EM RA MÁY GIẶT PHƠI QUẦN ÁO NHÉ
+Dialogue: 0,0:03:19.52,0:03:22.98,VietSub,,0,0,0,,CÁI ĐIỀU KHIỂN MÁY LẠNH CỦA TÔI SAO LẠI MỞ ĐƯỢC TIVI THẾ
+Dialogue: 0,0:03:23.02,0:03:24.98,VietSub,,0,0,0,,ÔNG XÃ, LÁT NỮA ANH VỀ SỬA GIÚP EM NHÉ
+Dialogue: 0,0:03:25.02,0:03:25.48,VietSub,,0,0,0,,GIANG
+Dialogue: 0,0:03:25.52,0:03:27.48,VietSub,,0,0,0,,L, CẬU CÓ HIỂU TIỂU THƯ ĐANG NÓI GÌ KHÔNG
+Dialogue: 0,0:03:27.52,0:03:29.48,VietSub,,0,0,0,,TÔI HIỂU TỪNG CHỮ CÔ ẤY NÓI
+Dialogue: 0,0:03:29.52,0:03:31.52,VietSub,,0,0,0,,NHƯNG GHÉP LẠI THÌ TÔI KHÔNG HIỂU GÌ
+Dialogue: 0,0:03:32.52,0:03:34.48,VietSub,,0,0,0,,CÁI ĐÓ RÕ RÀNG LÀ TÔI ĐANG CẢM NGỘ TRỜI ĐẤT MÀ
+Dialogue: 0,0:03:34.52,0:03:35.48,VietSub,,0,0,0,,THIÊN CƠ KHÔNG THỂ TIẾT LỘ
+Dialogue: 0,0:03:35.52,0:03:37.48,VietSub,,0,0,0,,CÁC NGƯỜI KHÔNG HIỂU LÀ CHUYỆN BÌNH THƯỜNG
+Dialogue: 0,0:03:37.52,0:03:38.98,VietSub,,0,0,0,,KHÔNG HỔ DANH LÀ TIỂU THƯ NHÀ TÔI
+Dialogue: 0,0:03:39.02,0:03:40.48,VietSub,,0,0,0,,ĐÚNG LÀ MỘT CÔ HẦU GÁI BÁCH HỢP
+Dialogue: 0,0:03:40.52,0:03:41.48,VietSub,,0,0,0,,NÓI NĂNG KIỂU GÌ THẾ
+Dialogue: 0,0:03:41.52,0:03:42.98,VietSub,,0,0,0,,TIỂU THƯ ĐÚNG LÀ ĐỈNH
+Dialogue: 0,0:03:43.02,0:03:43.98,VietSub,,0,0,0,,TÔI CÒN ĐỈNH HƠN
+Dialogue: 0,0:03:44.02,0:03:44.98,VietSub,,0,0,0,,!? ĐỈNH ĐỈNH?!
+Dialogue: 0,0:03:45.02,0:03:46.48,VietSub,,0,0,0,,THÔI THÔI, KHÔNG ĐÙA NỮA
+Dialogue: 0,0:03:46.52,0:03:49.48,VietSub,,0,0,0,,MÀ NÓI THẬT, SAO CẬU LẠI NGHĨ TRÁI ĐẤT LÀ LOLI THẾ
+Dialogue: 0,0:03:49.52,0:03:50.48,VietSub,,0,0,0,,TÍNH ĐẾN NAY
+Dialogue: 0,0:03:50.52,0:03:52.48,VietSub,,0,0,0,,TRÁI ĐẤT KHOẢNG 4,6 TỶ TUỔI
+Dialogue: 0,0:03:52.52,0:03:54.98,VietSub,,0,0,0,,CÒN VŨ TRỤ THÌ ĐÃ CÓ 13,8 TỶ NĂM
+Dialogue: 0,0:03:55.02,0:03:55.48,VietSub,,0,0,0,,SO SÁNH RA THÌ
+Dialogue: 0,0:03:55.52,0:03:57.98,VietSub,,0,0,0,,TRÁI ĐẤT CHẲNG PHẢI LÀ VỊ THÀNH NIÊN SAO
+Dialogue: 0,0:03:58.02,0:03:59.48,VietSub,,0,0,0,,HƠN NỮA CẬU NHÌN KHẮP HỆ MẶT TRỜI ĐI
+Dialogue: 0,0:03:59.52,0:04:02.48,VietSub,,0,0,0,,SO VỚI KÍCH THƯỚC CỦA CÁC HÀNH TINH KHỔNG LỒ NHƯ MỘC TINH, THỔ TINH
+Dialogue: 0,0:04:02.52,0:04:03.98,VietSub,,0,0,0,,TRÁI ĐẤT BÉ NHỎ ĐẾN THẾ
+Dialogue: 0,0:04:04.02,0:04:05.48,VietSub,,0,0,0,,ĐÚNG LÀ LOLI LUÔN RỒI
+Dialogue: 0,0:04:05.52,0:04:08.48,VietSub,,0,0,0,,MÀ TRÁI ĐẤT CÒN LÀ HÀNH TINH DUY NHẤT HIỆN NAY NUÔI DƯỠNG SỰ SỐNG
+Dialogue: 0,0:04:08.52,0:04:09.48,VietSub,,0,0,0,,CHẲNG PHẢI ĐÂY CHÍNH LÀ
+Dialogue: 0,0:04:09.52,0:04:10.48,VietSub,,0,0,0,,TIỂU THƯ
+Dialogue: 0,0:04:10.52,0:04:11.48,VietSub,,0,0,0,,NÓI THẾ NÀO NHỈ
+Dialogue: 0,0:04:11.52,0:04:12.48,VietSub,,0,0,0,,ĐIỆN ĐI
+Dialogue: 0,0:04:12.52,0:04:14.02,VietSub,,0,0,0,,ĐIỆN CHO TÔI THẬT MẠNH
+Dialogue: 0,0:04:15.02,0:04:15.52,VietSub,,0,0,0,,MIỆNG
+Dialogue: 0,0:04:16.02,0:04:16.98,VietSub,,0,0,0,,CỔ
+Dialogue: 0,0:04:17.02,0:04:19.48,VietSub,,0,0,0,,ĐÔI VỢ CHỒNG TRẺ NHÀ NÀY CHƠI THẬT LÀ BẠO
+Dialogue: 0,0:04:19.52,0:04:20.02,VietSub,,0,0,0,,CỔ
+Dialogue: 0,0:04:20.52,0:04:22.48,VietSub,,0,0,0,,ĐÂY LÀ MỘT THIẾU NỮ HUYẾT TỘC YẾU ỚT
+Dialogue: 0,0:04:22.52,0:04:23.98,VietSub,,0,0,0,,THIẾU NỮ NHÌN RA SẢNH
+Dialogue: 0,0:04:24.02,0:04:24.98,VietSub,,0,0,0,,HÀM CHUYỂN HÀNG, YẾU ỚT CHỖ NÀO
+Dialogue: 0,0:04:25.02,0:04:26.98,VietSub,,0,0,0,,NHƯNG TÔI THẤY TIỂU THƯ RẤT YẾU ỚT MÀ
+Dialogue: 0,0:04:27.02,0:04:28.48,VietSub,,0,0,0,,PHONG CHỐNG REUP, CÁI CON QUÁI VẬT CHỈ SỐ NGỒI XE LĂN IM MIỆNG ĐI
+Dialogue: 0,0:04:28.52,0:04:29.52,VietSub,,0,0,0,,O @TINH ĐIỀN
+Dialogue: 0,0:04:30.02,0:04:30.98,VietSub,,0,0,0,,REUP S
+Dialogue: 0,0:04:31.02,0:04:33.48,VietSub,,0,0,0,,REUP, NÓI ĐI SAO CẬU LẠI MANG CUỘN THÉP TỚI ĐÂY
+Dialogue: 0,0:04:33.52,0:04:34.48,VietSub,,0,0,0,,KHÔNG AI CHẶN À
+Dialogue: 0,0:04:34.52,0:04:35.48,VietSub,,0,0,0,,KHÔNG CÓ
+Dialogue: 0,0:04:35.52,0:04:36.48,VietSub,,0,0,0,,TÔI CHỈ ĐI DẠO BÌNH THƯỜNG THÔI
+Dialogue: 0,0:04:36.52,0:04:38.48,VietSub,,0,0,0,,THẤY BÊN ĐƯỜNG CÓ CUỘN THÉP KHÔNG AI LẤY
+Dialogue: 0,0:04:38.52,0:04:39.52,VietSub,,0,0,0,,THẾ LÀ NHẶT VỀ LUÔN
+Dialogue: 0,0:04:40.02,0:04:42.48,VietSub,,0,0,0,,TRƯỚC KHI LẤY TÔI CÒN CỐ TÌNH LÊN MẠNG TRA THỬ
+Dialogue: 0,0:04:42.52,0:04:42.98,VietSub,,0,0,0,,LÔI TRUNG HƯƠNG TRUNG
+Dialogue: 0,0:04:43.02,0:04:43.52,VietSub,,0,0,0,,TIỂU TINH TIỂU TINH
+Dialogue: 0,0:04:44.02,0:04:45.48,VietSub,,0,0,0,,BÊN ĐƯỜNG CÓ CUỘN THÉP KHÔNG AI LẤY
+Dialogue: 0,0:04:45.52,0:04:46.48,VietSub,,0,0,0,,TÔI NHẶT ĐI ĐƯỢC KHÔNG
+Dialogue: 0,0:04:46.52,0:04:47.48,VietSub,,0,0,0,,ĐƯỢC
+Dialogue: 0,0:04:47.52,0:04:48.98,VietSub,,0,0,0,,TÔI SẼ RÚT KHỎI CUỘC THI TRÍ TUỆ
+Dialogue: 0,0:04:49.02,0:04:50.98,VietSub,,0,0,0,,VÀ THỨC TRẮNG ĐÊM NGHIÊN CỨU CUỘN THÉP NÀY
+Dialogue: 0,0:04:51.02,0:04:51.48,VietSub,,0,0,0,,ĐỈNH
+Dialogue: 0,0:04:51.52,0:04:52.48,VietSub,,0,0,0,,BẮC, NÓI TRỌNG ĐIỂM ĐI
+Dialogue: 0,0:04:52.52,0:04:52.98,VietSub,,0,0,0,,BẮC
+Dialogue: 0,0:04:53.02,0:04:53.52,VietSub,,0,0,0,,XONG
+Dialogue: 0,0:04:54.02,0:04:54.98,VietSub,,0,0,0,,HOÀN TOÀN CÓ THỂ LẤY
+Dialogue: 0,0:04:55.02,0:04:55.52,VietSub,,0,0,0,,QUY ĐỊNH
+Dialogue: 0,0:04:56.02,0:04:56.98,VietSub,,0,0,0,,GIỚI CUỘN THÉP CÓ MỘT QUY ĐỊNH BẤT THÀNH VĂN
+Dialogue: 0,0:04:57.02,0:04:57.48,VietSub,,0,0,0,,QUY ĐỊNH
+Dialogue: 0,0:04:57.52,0:04:58.48,VietSub,,0,0,0,,AI ĐÁNH VĂNG ĐƯỢC CUỘN THÉP ĐI
+Dialogue: 0,0:04:58.52,0:05:01.02,VietSub,,0,0,0,,THÌ CUỘN THÉP NÀY LÀ CỦA NGƯỜI ĐÓ
