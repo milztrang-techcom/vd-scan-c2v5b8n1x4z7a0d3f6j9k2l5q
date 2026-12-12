@@ -19,7 +19,9 @@ def main():
         ok, frame = cap.read()
         if not ok:
             break
-        res, _ = ocr(frame)
+        h, w = frame.shape[:2]
+        crop = frame[int(h * 0.70):h, :]      # chỉ quét dải sub dưới, bỏ watermark/UI trên
+        res, _ = ocr(crop)
         if res:
             text = " ".join(str(x[1]).strip() for x in res if str(x[1]).strip())
             if text:
